@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-11-27-mit-contaminacion-datacenters-650-muertes-eeuu",
-            "titulo": "Estudio del MIT: la contaminación por la electricidad de datacenters causó 650 muertes en EE.UU.",
-            "resumen": "Un estudio del MIT publicado en Environmental Research Letters estima que la contaminación del aire asociada a la electricidad que consumieron los centros de datos de EE.UU. en 2023 causó unas 650 muertes prematuras, el 5,3% de la mortalidad ligada al sector eléctrico. Los mayores impactos se dan en el Medio Oeste, lejos de donde se concentran los datacenters, como Virginia y Texas.",
-            "fecha": "2026-11-27",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "Envirotec Magazine",
-            "url": "https://envirotecmagazine.com/2026/11/27/data-centres-distant-pollution-footprint",
             "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-11-29T11:18:18+00:00"
+        },
         {
             "id": "2026-11-27-chapelcross-escocia-planta-hidrogeno-50-mw-aprobada",
             "estado": "publicada",
