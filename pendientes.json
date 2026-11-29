@@ -1,4 +1,39 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-11-27-bp-iberdrola-castellon-25-mw-hidrogeno-verde-opera",
+      "titulo": "bp e Iberdrola inician operación de la mayor planta de hidrógeno verde de España, de 25 MW",
+      "resumen": "bp e Iberdrola pusieron en operación en la refinería de Castellón la mayor planta de hidrógeno verde de España, con un electrolizador de 25 MW. Producirá unas 2.800 toneladas de hidrógeno al año con 170 GWh de energía renovable de Iberdrola, y evitará unas 23.000 toneladas de CO2 anuales. Recibió 15 millones de euros de fondos europeos.",
+      "fecha": "2026-11-27",
+      "categoria": "energias",
+      "fuente": "GreentechLead",
+      "url": "https://greentechlead.com/renewable-energy/bp-and-iberdrola-launch-spains-largest-green-hydrogen-plant-with-25-mw-capacity-56838",
+      "alcance": "mundo",
+      "traducida": true
+    },
+    {
+      "id": "2026-11-27-chapelcross-escocia-planta-hidrogeno-50-mw-aprobada",
+      "titulo": "Escocia aprueba planta de hidrógeno de 50 MW en la antigua central nuclear de Chapelcross",
+      "resumen": "El concejo de Dumfries and Galloway, en Escocia, aprobó la planta Creca de Green Cat Hydrogen junto a la antigua central nuclear de Chapelcross. Tendrá un electrolizador de 50 MW y producirá más de 4.000 toneladas de hidrógeno al año; la empresa estima hasta 26.000 toneladas de CO2 evitadas anuales.",
+      "fecha": "2026-11-27",
+      "categoria": "energias",
+      "fuente": "Envirotec Magazine",
+      "url": "https://envirotecmagazine.com/2026/11/27/green-light-for-50-mw-hydrogen-plant-at-former-chapelcross-nuclear-site",
+      "alcance": "mundo",
+      "traducida": true
+    },
+    {
+      "id": "2026-11-27-mit-contaminacion-datacenters-650-muertes-eeuu",
+      "titulo": "Estudio del MIT: la contaminación por la electricidad de datacenters causó 650 muertes en EE.UU.",
+      "resumen": "Un estudio del MIT publicado en Environmental Research Letters estima que la contaminación del aire asociada a la electricidad que consumieron los centros de datos de EE.UU. en 2023 causó unas 650 muertes prematuras, el 5,3% de la mortalidad ligada al sector eléctrico. Los mayores impactos se dan en el Medio Oeste, lejos de donde se concentran los datacenters, como Virginia y Texas.",
+      "fecha": "2026-11-27",
+      "categoria": "energias",
+      "fuente": "Envirotec Magazine",
+      "url": "https://envirotecmagazine.com/2026/11/27/data-centres-distant-pollution-footprint",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    }
+  ],
   "decisiones": []
 }
