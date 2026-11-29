@@ -1,40 +1,18 @@
 {
   "pendientes": [
     {
-      "id": "2026-11-28-fap-base-frei-antartica-vuelos",
-      "titulo": "Chile autoriza a la Fuerza Aérea del Perú usar el aeródromo Teniente Marsh para sus vuelos antárticos",
-      "resumen": "La FACh y la DGAC autorizaron que aviones C-27J y C-130 de la Fuerza Aérea del Perú operen desde el aeródromo Teniente Marsh, en la Base Frei de la isla Rey Jorge. Los vuelos, entre diciembre de 2026 y febrero de 2027, reforzarán el puente aéreo hacia la estación peruana Machu Picchu, sin maniobras militares y con coordinación bilateral.",
-      "fecha": "2026-11-28",
-      "categoria": "industria",
-      "fuente": "BioBioChile",
-      "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/por-que-la-fuerza-aerea-del-peru-usara-una-base-chilena-para-sus-vuelos-a-la-antartida.shtml",
-      "alcance": "magallanes",
+      "id": "2026-10-16-trineo-de-viento-antartida-espanol",
+      "titulo": "Un trineo de viento español cruzará la Antártida sin emisiones en unos 80 días",
+      "resumen": "La expedición Trineo de Viento Antártida 2026-2027, liderada por el explorador Ramón Larramendi, recorrerá unos 3.400 km del interior antártico con un trineo impulsado por 20 cometas y energía solar. Viaja desde cerca de la base rusa Novolazárevskaya hasta la base franco-italiana Concordia con 16 proyectos científicos a bordo, en una ruta que, según la nota, retornaría a comienzos de febrero.",
+      "fecha": "2026-10-16",
+      "categoria": "innovacion",
+      "fuente": "Euronews",
+      "url": "https://es.euronews.com/2026/10/16/trineo-de-viento-proyecto-espanol-atravesara-antartida-sin-emisiones",
+      "alcance": "mundo",
       "traducida": false,
-      "seguimiento": "FACh en la Antártica",
+      "seguimiento": "Antártica",
       "sugeridaPor": "Carlos"
     }
   ],
-  "decisiones": [
-    {
-      "id": "2026-11-27-mit-contaminacion-datacenters-650-muertes-eeuu",
-      "estado": "publicada",
-      "categoria": "energias",
-      "alcance": "mundo",
-      "fecha": "2026-11-29T11:18:18+00:00"
-    },
-    {
-      "id": "2026-11-27-chapelcross-escocia-planta-hidrogeno-50-mw-aprobada",
-      "estado": "publicada",
-      "categoria": "energias",
-      "alcance": "mundo",
-      "fecha": "2026-11-29T11:17:57+00:00"
-    },
-    {
-      "id": "2026-11-27-bp-iberdrola-castellon-25-mw-hidrogeno-verde-opera",
-      "estado": "publicada",
-      "categoria": "energias",
-      "alcance": "mundo",
-      "fecha": "2026-11-29T11:17:50+00:00"
-    }
-  ]
+  "decisiones": []
 }
