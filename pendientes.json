@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
-            "titulo": "Estudio pide electrificar barcos atracados: emisiones en puertos europeos cuestan 2.500 millones al año",
-            "resumen": "Transport & Environment analizó los 100 mayores puertos europeos: un barco atracado emite tanto óxido de azufre como 19.300 autos al año y el daño suma unos 2.500 millones de euros anuales, con Rotterdam a la cabeza (350 millones). La conexión eléctrica en muelle podría reducir esos costos en torno a 40%.",
-            "fecha": "2026-11-30",
-            "categoria": "medioambiente",
-            "fuente": "Euronews",
-            "url": "https://es.euronews.com/2026/11/30/los-puertos-mas-toxicos-de-europa-un-estudio-pide-electrificar-los-barcos-en-puerto",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
             "titulo": "Sierra Club: los datacenters podrían borrar 15 años de avance climático de EE.UU. en solo tres",
             "resumen": "Un informe del Sierra Club advierte que cerca de 250 GW de nuevas centrales a gas se construyen para alimentar centros de datos de IA en EE.UU., lo que podría anular en tres años 15 años de reducción de emisiones. Propone triplicar la solar y duplicar la eólica para bajar el CO2 un 25% bajo 2025.",
@@ -25,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
+            "estado": "publicada",
+            "categoria": "medioambiente",
+            "alcance": "mundo",
+            "fecha": "2026-12-01T11:14:22+00:00"
+        },
         {
             "id": "2026-11-30-encuentro-empresarial-magallanes-170-empresas",
             "estado": "publicada",
