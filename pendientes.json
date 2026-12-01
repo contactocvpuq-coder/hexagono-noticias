@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
-            "titulo": "Sierra Club: los datacenters podrían borrar 15 años de avance climático de EE.UU. en solo tres",
-            "resumen": "Un informe del Sierra Club advierte que cerca de 250 GW de nuevas centrales a gas se construyen para alimentar centros de datos de IA en EE.UU., lo que podría anular en tres años 15 años de reducción de emisiones. Propone triplicar la solar y duplicar la eólica para bajar el CO2 un 25% bajo 2025.",
-            "fecha": "2026-11-30",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "Truthout",
-            "url": "https://truthout.org/articles/data-centers-are-set-to-undo-15-years-of-us-climate-progress-report/",
             "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-01T11:14:43+00:00"
+        },
         {
             "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
             "estado": "publicada",
