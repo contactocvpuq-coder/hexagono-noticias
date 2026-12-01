@@ -1,54 +1,54 @@
 {
-    "pendientes": [],
-    "decisiones": [
-        {
-            "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-01T11:14:43+00:00"
-        },
-        {
-            "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
-            "estado": "publicada",
-            "categoria": "medioambiente",
-            "alcance": "mundo",
-            "fecha": "2026-12-01T11:14:22+00:00"
-        },
-        {
-            "id": "2026-11-30-encuentro-empresarial-magallanes-170-empresas",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-01T11:14:08+00:00"
-        },
-        {
-            "id": "2026-10-16-trineo-de-viento-antartida-espanol",
-            "estado": "publicada",
-            "categoria": "innovacion",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:48+00:00"
-        },
-        {
-            "id": "2026-11-28-fap-base-frei-antartica-vuelos",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-11-30T10:46:36+00:00"
-        },
-        {
-            "id": "2026-11-29-irlanda-datacenters-17-millones-toneladas-co2",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:25+00:00"
-        },
-        {
-            "id": "2026-11-30-portugal-pracana-central-hibrida-solar-hidraulica",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:11+00:00"
-        }
-    ]
+  "pendientes": [],
+  "decisiones": [
+    {
+      "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-01T11:14:43+00:00"
+    },
+    {
+      "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
+      "estado": "publicada",
+      "categoria": "medioambiente",
+      "alcance": "mundo",
+      "fecha": "2026-12-01T11:14:22+00:00"
+    },
+    {
+      "id": "2026-11-30-encuentro-empresarial-magallanes-170-empresas",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-01T11:14:08+00:00"
+    },
+    {
+      "id": "2026-10-16-trineo-de-viento-antartida-espanol",
+      "estado": "publicada",
+      "categoria": "innovacion",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:48+00:00"
+    },
+    {
+      "id": "2026-11-28-fap-base-frei-antartica-vuelos",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-11-30T10:46:36+00:00"
+    },
+    {
+      "id": "2026-11-29-irlanda-datacenters-17-millones-toneladas-co2",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:25+00:00"
+    },
+    {
+      "id": "2026-11-30-portugal-pracana-central-hibrida-solar-hidraulica",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:11+00:00"
+    }
+  ]
 }
