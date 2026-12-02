@@ -69,6 +69,17 @@
         "alcance": "mundo"
     },
     {
+        "id": "2026-11-30-china-ducto-hidrogeno-195-km-entra-operacion",
+        "titulo": "China pone en operación su ducto de hidrógeno puro de 195 km en Mongolia Interior",
+        "resumen": "El ducto une la base de hidrógeno verde de Darhan Muminggan con la industria de Baotou, con capacidad de 100.000 toneladas al año ampliable a 240.000. Opera a 6,3 MPa y reduce el costo de transporte de unos 13 a 3 yuanes por kilo, cerca de 77% menos que en camiones.",
+        "fecha": "2026-11-30",
+        "categoria": "energias",
+        "fuente": "H2 Business News",
+        "url": "https://h2businessnews.com/china-estrena-su-mayor-infraestructura-de-transporte-de-hidrogeno-195-kilometros-y-100-000-toneladas-anuales/",
+        "traducida": false,
+        "alcance": "mundo"
+    },
+    {
         "id": "2026-11-29-irlanda-datacenters-17-millones-toneladas-co2",
         "titulo": "Datacenters de Irlanda emitieron 1,7 millones de toneladas de CO2 en 2025 y podrían triplicarlo",
         "resumen": "Un análisis de RTÉ Investigates calcula que los centros de datos irlandeses emitieron más de 1,7 millones de toneladas de CO2 en 2025 por su consumo de red, 1,55 millones de ellas en campus hiperescala y más de la mitad atribuibles a Amazon. Si se concretan ocho proyectos previstos, las emisiones podrían llegar a 4,5-6 millones de toneladas al año.",
