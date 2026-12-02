@@ -1,5 +1,41 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-02-ue-boom-datacenters-demanda-equivalente-espana",
+      "titulo": "El auge de los datacenters en Europa podría sumar una demanda eléctrica equivalente a la de España",
+      "resumen": "Un informe de Beyond Fossil Fuels estima que triplicar la capacidad de centros de datos de IA en la UE en siete años costaría unos 73.000 millones de euros extra en energía, incluidos 29.000 millones en conexiones a la red. Si la mitad se cubre con gas, se emitirían unos 205 millones de toneladas adicionales de gases de efecto invernadero.",
+      "fecha": "2026-12-02",
+      "categoria": "energias",
+      "fuente": "Euronews",
+      "url": "https://www.euronews.com/2026/12/02/europes-data-centre-boom-could-add-the-equivalent-of-spains-entire-electricity-demand",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-01-eeuu-congreso-aprueba-baaja-permisos-datacenters",
+      "titulo": "El Congreso de EE.UU. aprueba la ley BAAJA que acelera permisos para energía y datacenters",
+      "resumen": "La Cámara de Representantes aprobó por 249 a 176 la ley BAAJA, ya votada por el Senado el 19 de noviembre, que agiliza permisos para líneas eléctricas, ductos y plantas solares y acota las revisiones ambientales. Incluye un programa de apoyo a comunidades con datacenters y busca que sus desarrolladores paguen su propia energía.",
+      "fecha": "2026-12-01",
+      "categoria": "energias",
+      "fuente": "Fortune",
+      "url": "https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-11-30-china-ducto-hidrogeno-195-km-entra-operacion",
+      "titulo": "China pone en operación su ducto de hidrógeno puro de 195 km en Mongolia Interior",
+      "resumen": "El ducto une la base de hidrógeno verde de Darhan Muminggan con la industria de Baotou, con capacidad de 100.000 toneladas al año ampliable a 240.000. Opera a 6,3 MPa y reduce el costo de transporte de unos 13 a 3 yuanes por kilo, cerca de 77% menos que en camiones.",
+      "fecha": "2026-11-30",
+      "categoria": "energias",
+      "fuente": "H2 Business News",
+      "url": "https://h2businessnews.com/china-estrena-su-mayor-infraestructura-de-transporte-de-hidrogeno-195-kilometros-y-100-000-toneladas-anuales/",
+      "alcance": "mundo",
+      "traducida": false
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
