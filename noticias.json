@@ -67,6 +67,18 @@
         "alcance": "magallanes"
     },
     {
+        "id": "2026-12-01-google-paraliza-datacenter-valonia-agua-sambre",
+        "titulo": "Google paraliza un centro de datos en Valonia: autoridades rechazaron usar agua del río Sambre",
+        "resumen": "Google detuvo la construcción de un centro de datos en Farciennes (Bélgica) después de que la región de Valonia advirtiera que faltaba el permiso urbanístico adecuado. El permiso original contemplaba refrigeración por aire y la región rechazó captar agua del río Sambre por riesgo de escasez hídrica.",
+        "fecha": "2026-12-01",
+        "categoria": "digital",
+        "fuente": "Euronews",
+        "url": "https://es.euronews.com/2026/12/01/paralizan-un-centro-de-datos-de-google-en-valonia-por-conflictos-medioambientales",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-01-eeuu-congreso-aprueba-baaja-permisos-datacenters",
         "titulo": "El Congreso de EE.UU. aprueba la ley BAAJA que acelera permisos para energía y datacenters",
         "resumen": "La Cámara de Representantes aprobó por 249 a 176 la ley BAAJA, ya votada por el Senado el 19 de noviembre, que agiliza permisos para líneas eléctricas, ductos y plantas solares y acota las revisiones ambientales. Incluye un programa de apoyo a comunidades con datacenters y busca que sus desarrolladores paguen su propia energía.",
