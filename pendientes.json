@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-01-google-paraliza-datacenter-valonia-agua-sambre",
-            "titulo": "Google paraliza un centro de datos en Valonia: autoridades rechazaron usar agua del río Sambre",
-            "resumen": "Google detuvo la construcción de un centro de datos en Farciennes (Bélgica) después de que la región de Valonia advirtiera que faltaba el permiso urbanístico adecuado. El permiso original contemplaba refrigeración por aire y la región rechazó captar agua del río Sambre por riesgo de escasez hídrica.",
-            "fecha": "2026-12-01",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "Euronews",
-            "url": "https://es.euronews.com/2026/12/01/paralizan-un-centro-de-datos-de-google-en-valonia-por-conflictos-medioambientales",
             "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-03T11:17:01+00:00"
+        },
         {
             "id": "2026-12-02-nutrisco-recylink-residuos-pesqueros-porvenir",
             "estado": "publicada",
