@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
-            "titulo": "INACH cierra la expedición antártica de invierno y arranca la campaña de verano en la Antártica",
-            "resumen": "La base Profesor Julio Escudero, en isla Rey Jorge, operó todo el año por segundo año consecutivo y la expedición de invierno reunió unas 100 muestras de precipitación y nieve. La campaña de verano corre de diciembre a marzo con apoyo de los buques Almirante Viel y Sargento Aldea, además del Ejército y la FACh.",
-            "fecha": "2026-12-03",
-            "categoria": "innovacion",
-            "fuente": "INACH",
-            "url": "https://www.inach.cl/concluye-expedicion-cientifica-antartica-de-invierno-y-comienza-la-campana-estival-en-el-continente-blanco/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-03-noruega-paraliza-datacenter-ia-buho-real",
             "titulo": "Noruega paraliza un centro de datos de IA de 2.400 millones de euros por un búho real en peligro",
             "resumen": "El administrador estatal retiró el permiso de construcción del Tonstad Datapark, en Sirdal, porque se otorgó sin el proceso de planificación ni las evaluaciones de impacto exigidas; en la zona habría un búho real, especie amenazada en Noruega. La desarrolladora GreenScale dice que sigue comprometida y el proyecto podría retrasarse meses.",
@@ -25,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
+            "estado": "publicada",
+            "categoria": "innovacion",
+            "alcance": "magallanes",
+            "fecha": "2026-12-04T11:13:37+00:00"
+        },
         {
             "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
             "estado": "publicada",
