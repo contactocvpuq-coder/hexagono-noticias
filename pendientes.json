@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
-            "titulo": "FACh refuerza la logística de Glaciar Unión con vuelos de Twin Otter y C-130 desde Punta Arenas",
-            "resumen": "Dos Twin Otter de la IV Brigada Aérea hicieron cuatro viajes al sector del Monte Vinson para una expedición del Ejército e INACH que busca instalar una estación meteorológica permanente. Un C-130 Hércules voló dos veces directo desde Punta Arenas con víveres y equipos a la estación, a 1.129 km del Polo Sur.",
-            "fecha": "2026-12-03",
-            "categoria": "industria",
-            "fuente": "ITV Patagonia",
-            "url": "https://www.itvpatagonia.com/noticias/regional/03-12-2026/fuerza-aerea-refuerza-apoyo-logistico-a-estacion-cientifica-glaciar-union-en-la-antartica/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
             "titulo": "INACH cierra la expedición antártica de invierno y arranca la campaña de verano en la Antártica",
             "resumen": "La base Profesor Julio Escudero, en isla Rey Jorge, operó todo el año por segundo año consecutivo y la expedición de invierno reunió unas 100 muestras de precipitación y nieve. La campaña de verano corre de diciembre a marzo con apoyo de los buques Almirante Viel y Sargento Aldea, además del Ejército y la FACh.",
@@ -36,6 +25,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-04T11:13:14+00:00"
+        },
         {
             "id": "2026-12-03-chile-x-chile-conectar-magallanes-carretera-austral",
             "estado": "publicada",
