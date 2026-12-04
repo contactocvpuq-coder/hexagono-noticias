@@ -1,5 +1,51 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-03-chile-x-chile-conectar-magallanes-carretera-austral",
+      "titulo": "Proyecto Chile x Chile propone unir Magallanes con la Carretera Austral sin pasar por Argentina",
+      "resumen": "En una conferencia en Asogama, en Punta Arenas, se presentó el proyecto que busca un enlace terrestre entre Los Lagos, Aysén y Magallanes por territorio chileno. Se propone estudiar una conexión marítima directa entre el golfo Almirante Montt y el seno Skyring, y se pidió un estudio de factibilidad al Gobierno Regional.",
+      "fecha": "2026-12-03",
+      "categoria": "industria",
+      "fuente": "ITV Patagonia",
+      "url": "https://www.itvpatagonia.com/noticias/regional/03-12-2026/proyecto-chile-x-chile-busca-conectar-magallanes-con-la-carretera-austral-sin-pasar-por-argentina/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
+      "titulo": "FACh refuerza la logística de Glaciar Unión con vuelos de Twin Otter y C-130 desde Punta Arenas",
+      "resumen": "Dos Twin Otter de la IV Brigada Aérea hicieron cuatro viajes al sector del Monte Vinson para una expedición del Ejército e INACH que busca instalar una estación meteorológica permanente. Un C-130 Hércules voló dos veces directo desde Punta Arenas con víveres y equipos a la estación, a 1.129 km del Polo Sur.",
+      "fecha": "2026-12-03",
+      "categoria": "industria",
+      "fuente": "ITV Patagonia",
+      "url": "https://www.itvpatagonia.com/noticias/regional/03-12-2026/fuerza-aerea-refuerza-apoyo-logistico-a-estacion-cientifica-glaciar-union-en-la-antartica/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
+      "titulo": "INACH cierra la expedición antártica de invierno y arranca la campaña de verano en la Antártica",
+      "resumen": "La base Profesor Julio Escudero, en isla Rey Jorge, operó todo el año por segundo año consecutivo y la expedición de invierno reunió unas 100 muestras de precipitación y nieve. La campaña de verano corre de diciembre a marzo con apoyo de los buques Almirante Viel y Sargento Aldea, además del Ejército y la FACh.",
+      "fecha": "2026-12-03",
+      "categoria": "innovacion",
+      "fuente": "INACH",
+      "url": "https://www.inach.cl/concluye-expedicion-cientifica-antartica-de-invierno-y-comienza-la-campana-estival-en-el-continente-blanco/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-03-noruega-paraliza-datacenter-ia-buho-real",
+      "titulo": "Noruega paraliza un centro de datos de IA de 2.400 millones de euros por un búho real en peligro",
+      "resumen": "El administrador estatal retiró el permiso de construcción del Tonstad Datapark, en Sirdal, porque se otorgó sin el proceso de planificación ni las evaluaciones de impacto exigidas; en la zona habría un búho real, especie amenazada en Noruega. La desarrolladora GreenScale dice que sigue comprometida y el proyecto podría retrasarse meses.",
+      "fecha": "2026-12-03",
+      "categoria": "digital",
+      "fuente": "Euronews",
+      "url": "https://es.euronews.com/2026/12/03/noruega-paraliza-un-centro-de-datos-de-ia-tras-hallar-un-buho-real-en-peligro-de-extincion",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "Datacenters y emisiones"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-01-google-paraliza-datacenter-valonia-agua-sambre",
