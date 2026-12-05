@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
-            "titulo": "INACH alista piloto de hidrógeno verde de US$1,2 millones en la base Escudero para reducir diésel",
-            "resumen": "El Instituto Antártico Chileno ultima los permisos ambientales de un sistema híbrido solar, eólico, con baterías y celdas de hidrógeno en la base Profesor Julio Escudero, en isla Rey Jorge, que partiría el próximo año. Busca que el 65% de la energía de la base sea limpia y produciría hasta 5 kg de hidrógeno al año a partir de aguas residuales.",
-            "fecha": "2026-12-04",
-            "categoria": "energias",
-            "fuente": "BioBioChile (EFE)",
-            "url": "https://www.biobiochile.cl/noticias/nacional/region-de-magallanes/2026/12/04/chile-prepara-piloto-de-hidrogeno-verde-en-la-antartica-para-descarbonizar-su-base-cientifica.shtml",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-04-magallanica-airlines-sociedad-nueva-aerolinea",
             "titulo": "Constituyen Magallánica Airlines, nueva aerolínea regional con capital de $14 mil millones",
             "resumen": "La sociedad se creó en Punta Arenas para ofrecer vuelos de pasajeros y carga nacionales e internacionales, con una serie de acciones \"Comunidad Regional\" y una tarifa protegida para residentes de Magallanes. Aún no se registra en el SII ni ha pedido el certificado de operador a la DGAC, y no tiene fecha de inicio.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "magallanes",
+            "fecha": "2026-12-05T11:57:56+00:00"
+        },
         {
             "id": "2026-12-04-chile-5000-buses-electricos",
             "estado": "publicada",
