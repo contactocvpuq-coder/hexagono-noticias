@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-04-magallanica-airlines-sociedad-nueva-aerolinea",
-            "titulo": "Constituyen Magallánica Airlines, nueva aerolínea regional con capital de $14 mil millones",
-            "resumen": "La sociedad se creó en Punta Arenas para ofrecer vuelos de pasajeros y carga nacionales e internacionales, con una serie de acciones \"Comunidad Regional\" y una tarifa protegida para residentes de Magallanes. Aún no se registra en el SII ni ha pedido el certificado de operador a la DGAC, y no tiene fecha de inicio.",
-            "fecha": "2026-12-04",
+            "estado": "publicada",
             "categoria": "industria",
-            "fuente": "ITV Patagonia",
-            "url": "https://www.itvpatagonia.com/noticias/regional/04-12-2026/crean-sociedad-para-una-nueva-linea-aerea-en-magallanes-con-capital-de-14-mil-millones/",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-05T11:58:08+00:00"
+        },
         {
             "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
             "estado": "publicada",
