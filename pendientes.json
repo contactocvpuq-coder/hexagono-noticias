@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-04-chile-5000-buses-electricos",
-            "titulo": "Chile llega a 5.000 buses eléctricos con la llegada de 91 nuevas unidades",
-            "resumen": "Unos 4.500 buses eléctricos operan en la Región Metropolitana y 500 en otras regiones. Las 91 nuevas unidades llegaron desde China por San Antonio y desde febrero de 2027 cubrirán 10 servicios del norte de Santiago, operados por Conecta Movility.",
-            "fecha": "2026-12-04",
-            "categoria": "energias",
-            "fuente": "Reporte Sostenible",
-            "url": "https://reportesostenible.cl/blog/chile-alcanza-los-5000-buses-electricos-biministro-de-grange-destaca-hito-tras-llegada-de-91-nuevas-unidades/",
-            "alcance": "chile",
-            "traducida": false
-        },
-        {
             "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
             "titulo": "INACH alista piloto de hidrógeno verde de US$1,2 millones en la base Escudero para reducir diésel",
             "resumen": "El Instituto Antártico Chileno ultima los permisos ambientales de un sistema híbrido solar, eólico, con baterías y celdas de hidrógeno en la base Profesor Julio Escudero, en isla Rey Jorge, que partiría el próximo año. Busca que el 65% de la energía de la base sea limpia y produciría hasta 5 kg de hidrógeno al año a partir de aguas residuales.",
@@ -35,6 +24,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-04-chile-5000-buses-electricos",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "chile",
+            "fecha": "2026-12-05T11:57:46+00:00"
+        },
         {
             "id": "2026-12-04-centolla-magallanes-desembarques-suben-20",
             "estado": "publicada",
