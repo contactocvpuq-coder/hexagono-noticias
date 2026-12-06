@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
-            "titulo": "Argentina abre sanciones contra Subsea 7 y tres fondos accionistas de Navitas por el proyecto Sea Lion",
-            "resumen": "El gobierno argentino inició procesos sancionatorios contra Subsea 7, que provee infraestructura submarina, y los fondos Ayalim, Tamir Fishman y More, accionistas de Navitas Petroleum. Se suman a 65 empresas ya sancionadas por el desarrollo de Sea Lion en la cuenca Norte de Falkland/Malvinas, que apunta a unos 319 millones de barriles.",
-            "fecha": "2026-12-04",
-            "categoria": "energias",
-            "fuente": "Meganoticias (Aton)",
-            "url": "https://www.meganoticias.cl/mundo/537939-argentina-sancionara-a-cuatro-empresas-vinculadas-a-proyecto-petrolero-en-malvinas-04-12-2026.html",
-            "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "Falkland / Malvinas"
-        },
-        {
             "id": "2026-12-04-pecom-comodoro-rivadavia-explosion-residuos-mar",
             "titulo": "Explosión en planta química de PECOM en Comodoro Rivadavia lleva residuos al Atlántico",
             "resumen": "Un incendio con explosiones en la planta de PECOM en el parque industrial de Comodoro Rivadavia (Chubut) fue controlado el 3 de diciembre sin víctimas. Residuos líquidos llegaron al mar por el arroyo La Mata; se prohibió el baño en Rada Tilly y se analizan muestras de agua y arena. La fiscalía advierte que podrían avanzar hacia Santa Cruz.",
@@ -25,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-06T12:39:25+00:00"
+        },
         {
             "id": "2026-12-04-acera-cinco-prioridades-electrificar-chile",
             "estado": "publicada",
