@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-04-repsol-p2h2-electrolizador-aem-48-7-kwh-kg",
+    "titulo": "Repsol y Power to Hydrogen validan un electrolizador AEM de 48,7 kWh por kilo y 52.000 horas de vida útil",
+    "resumen": "Un piloto en Ohio con una pila de 10 kW logró un consumo de 48,7 kWh por kilo de hidrógeno, con 99,9% de pureza y una vida útil proyectada de 52.000 horas, según las empresas. Repsol estima que cerca del 60% del costo del hidrógeno renovable depende del consumo del electrolizador. La prueba se presentó en Madrid en el evento Road to Zero del hub All4Zero.",
+    "fecha": "2026-12-04",
+    "categoria": "energias",
+    "fuente": "El Periódico de la Energía",
+    "url": "https://elperiodicodelaenergia.com/repsol-y-power-to-hydrogen-validan-un-electrolizador-que-consume-48-7-kwh-por-kilo-de-hidrogeno-y-proyecta-52-000-horas-de-vida-util/",
+    "traducida": false,
+    "alcance": "mundo"
+  },
+  {
     "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
     "titulo": "INACH alista piloto de hidrógeno verde de US$1,2 millones en la base Escudero para reducir diésel",
     "resumen": "El Instituto Antártico Chileno ultima los permisos ambientales de un sistema híbrido solar, eólico, con baterías y celdas de hidrógeno en la base Profesor Julio Escudero, en isla Rey Jorge, que partiría el próximo año. Busca que el 65% de la energía de la base sea limpia y produciría hasta 5 kg de hidrógeno al año a partir de aguas residuales.",
@@ -53,6 +64,17 @@
     "url": "https://reportesostenible.cl/blog/chile-alcanza-los-5000-buses-electricos-biministro-de-grange-destaca-hito-tras-llegada-de-91-nuevas-unidades/",
     "traducida": false,
     "alcance": "chile"
+  },
+  {
+    "id": "2026-12-04-mercedes-camiones-hidrogeno-600000-km-nextgenh2",
+    "titulo": "Camiones de hidrógeno de Mercedes suman 600.000 km en pruebas y preparan 100 unidades para 2027",
+    "resumen": "Cinco camiones de prueba de Daimler Truck con clientes reales superan los 600.000 km desde 2024. La empresa fabricará 100 camiones NextGenH2 con hidrógeno líquido en Wörth am Rhein, con autonomía declarada de más de 1.000 km y primeras entregas en 2027. Su CEO sostiene que 2.000 estaciones de hidrógeno en Europa serían más simples que cargar seis millones de camiones eléctricos.",
+    "fecha": "2026-12-04",
+    "categoria": "energias",
+    "fuente": "Xataka",
+    "url": "https://www.xataka.com/movilidad/barato-que-dar-servicio-a-6-millones-camiones-electricos-mercedes-recorre-600-000-kilometros-hidrogeno-prepara-su-despliegue/amp",
+    "traducida": false,
+    "alcance": "mundo"
   },
   {
     "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
@@ -119,6 +141,17 @@
     "categoria": "industria",
     "fuente": "ITV Patagonia",
     "url": "https://www.itvpatagonia.com/noticias/regional/03-12-2026/fuerza-aerea-refuerza-apoyo-logistico-a-estacion-cientifica-glaciar-union-en-la-antartica/",
+    "traducida": false,
+    "alcance": "magallanes"
+  },
+  {
+    "id": "2026-12-03-armada-fiscalizacion-naves-estrecho-magallanes",
+    "titulo": "Autoridad Marítima refuerza la fiscalización de naves en el Estrecho de Magallanes",
+    "resumen": "La Armada desplegó la unidad LPM 4407 \"Cabo Froward\" en el sector Agua Fresca del Estrecho de Magallanes para el control permanente de naves nacionales y extranjeras. La unidad depende de la Gobernación Marítima de Punta Arenas y se suma a faros, estaciones de radio costeras, capitanías de puerto y retenes de policía marítima.",
+    "fecha": "2026-12-03",
+    "categoria": "industria",
+    "fuente": "Armada de Chile",
+    "url": "https://www.armada.cl/autoridad-maritima-refuerza-la-fiscalizacion-de-naves-en-el-estrecho-de",
     "traducida": false,
     "alcance": "magallanes"
   },
