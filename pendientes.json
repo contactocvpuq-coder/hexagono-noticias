@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-04-pecom-comodoro-rivadavia-explosion-residuos-mar",
-            "titulo": "Explosión en planta química de PECOM en Comodoro Rivadavia lleva residuos al Atlántico",
-            "resumen": "Un incendio con explosiones en la planta de PECOM en el parque industrial de Comodoro Rivadavia (Chubut) fue controlado el 3 de diciembre sin víctimas. Residuos líquidos llegaron al mar por el arroyo La Mata; se prohibió el baño en Rada Tilly y se analizan muestras de agua y arena. La fiscalía advierte que podrían avanzar hacia Santa Cruz.",
-            "fecha": "2026-12-04",
+            "estado": "publicada",
             "categoria": "medioambiente",
-            "fuente": "Euronews",
-            "url": "https://es.euronews.com/2026/12/04/explosion-planta-quimica-pecom-argentina-vertido-atlantico",
             "alcance": "mundo",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-06T12:39:46+00:00"
+        },
         {
             "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
             "estado": "publicada",
