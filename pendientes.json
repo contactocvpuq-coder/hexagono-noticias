@@ -1,187 +1,224 @@
 {
-    "pendientes": [],
-    "decisiones": [
-        {
-            "id": "2026-12-04-pecom-comodoro-rivadavia-explosion-residuos-mar",
-            "estado": "publicada",
-            "categoria": "medioambiente",
-            "alcance": "mundo",
-            "fecha": "2026-12-06T12:39:46+00:00"
-        },
-        {
-            "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-06T12:39:25+00:00"
-        },
-        {
-            "id": "2026-12-04-acera-cinco-prioridades-electrificar-chile",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "chile",
-            "fecha": "2026-12-06T12:39:18+00:00"
-        },
-        {
-            "id": "2026-12-04-magallanica-airlines-sociedad-nueva-aerolinea",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-05T11:58:08+00:00"
-        },
-        {
-            "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "magallanes",
-            "fecha": "2026-12-05T11:57:56+00:00"
-        },
-        {
-            "id": "2026-12-04-chile-5000-buses-electricos",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "chile",
-            "fecha": "2026-12-05T11:57:46+00:00"
-        },
-        {
-            "id": "2026-12-04-centolla-magallanes-desembarques-suben-20",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-05T11:57:36+00:00"
-        },
-        {
-            "id": "2026-12-03-noruega-paraliza-datacenter-ia-buho-real",
-            "estado": "publicada",
-            "categoria": "digital",
-            "alcance": "mundo",
-            "fecha": "2026-12-04T11:14:04+00:00"
-        },
-        {
-            "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
-            "estado": "publicada",
-            "categoria": "innovacion",
-            "alcance": "magallanes",
-            "fecha": "2026-12-04T11:13:37+00:00"
-        },
-        {
-            "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-04T11:13:14+00:00"
-        },
-        {
-            "id": "2026-12-03-chile-x-chile-conectar-magallanes-carretera-austral",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-04T11:13:07+00:00"
-        },
-        {
-            "id": "2026-12-01-google-paraliza-datacenter-valonia-agua-sambre",
-            "estado": "publicada",
-            "categoria": "digital",
-            "alcance": "mundo",
-            "fecha": "2026-12-03T11:17:01+00:00"
-        },
-        {
-            "id": "2026-12-02-nutrisco-recylink-residuos-pesqueros-porvenir",
-            "estado": "publicada",
-            "categoria": "medioambiente",
-            "alcance": "magallanes",
-            "fecha": "2026-12-03T11:16:42+00:00"
-        },
-        {
-            "id": "2026-12-02-hif-idemitsu-e-gasolina-haru-oni-japon",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "magallanes",
-            "fecha": "2026-12-03T11:16:31+00:00"
-        },
-        {
-            "id": "2026-12-02-chile-13-1-gw-fotovoltaicos-1-3-gw-almacenamiento",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "chile",
-            "fecha": "2026-12-03T11:16:14+00:00"
-        },
-        {
-            "id": "2026-12-02-argentina-campana-antartica-2026-2027-buques-petrel",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "mundo",
-            "fecha": "2026-12-03T11:16:05+00:00"
-        },
-        {
-            "id": "2026-11-30-china-ducto-hidrogeno-195-km-entra-operacion",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-02T10:52:58+00:00"
-        },
-        {
-            "id": "2026-12-01-eeuu-congreso-aprueba-baaja-permisos-datacenters",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-02T10:52:39+00:00"
-        },
-        {
-            "id": "2026-12-02-ue-boom-datacenters-demanda-equivalente-espana",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-02T10:52:32+00:00"
-        },
-        {
-            "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-12-01T11:14:43+00:00"
-        },
-        {
-            "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
-            "estado": "publicada",
-            "categoria": "medioambiente",
-            "alcance": "mundo",
-            "fecha": "2026-12-01T11:14:22+00:00"
-        },
-        {
-            "id": "2026-11-30-encuentro-empresarial-magallanes-170-empresas",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-12-01T11:14:08+00:00"
-        },
-        {
-            "id": "2026-10-16-trineo-de-viento-antartida-espanol",
-            "estado": "publicada",
-            "categoria": "innovacion",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:48+00:00"
-        },
-        {
-            "id": "2026-11-28-fap-base-frei-antartica-vuelos",
-            "estado": "publicada",
-            "categoria": "industria",
-            "alcance": "magallanes",
-            "fecha": "2026-11-30T10:46:36+00:00"
-        },
-        {
-            "id": "2026-11-29-irlanda-datacenters-17-millones-toneladas-co2",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:25+00:00"
-        },
-        {
-            "id": "2026-11-30-portugal-pracana-central-hibrida-solar-hidraulica",
-            "estado": "publicada",
-            "categoria": "energias",
-            "alcance": "mundo",
-            "fecha": "2026-11-30T10:46:11+00:00"
-        }
-    ]
+  "pendientes": [
+    {
+      "id": "2026-12-04-mercedes-camiones-hidrogeno-600000-km-nextgenh2",
+      "titulo": "Camiones de hidrógeno de Mercedes suman 600.000 km en pruebas y preparan 100 unidades para 2027",
+      "resumen": "Cinco camiones de prueba de Daimler Truck con clientes reales superan los 600.000 km desde 2024. La empresa fabricará 100 camiones NextGenH2 con hidrógeno líquido en Wörth am Rhein, con autonomía declarada de más de 1.000 km y primeras entregas en 2027. Su CEO sostiene que 2.000 estaciones de hidrógeno en Europa serían más simples que cargar seis millones de camiones eléctricos.",
+      "fecha": "2026-12-04",
+      "categoria": "energias",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/movilidad/barato-que-dar-servicio-a-6-millones-camiones-electricos-mercedes-recorre-600-000-kilometros-hidrogeno-prepara-su-despliegue/amp",
+      "alcance": "mundo",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    },
+    {
+      "id": "2026-12-04-repsol-p2h2-electrolizador-aem-48-7-kwh-kg",
+      "titulo": "Repsol y Power to Hydrogen validan un electrolizador AEM de 48,7 kWh por kilo y 52.000 horas de vida útil",
+      "resumen": "Un piloto en Ohio con una pila de 10 kW logró un consumo de 48,7 kWh por kilo de hidrógeno, con 99,9% de pureza y una vida útil proyectada de 52.000 horas, según las empresas. Repsol estima que cerca del 60% del costo del hidrógeno renovable depende del consumo del electrolizador. La prueba se presentó en Madrid en el evento Road to Zero del hub All4Zero.",
+      "fecha": "2026-12-04",
+      "categoria": "energias",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/repsol-y-power-to-hydrogen-validan-un-electrolizador-que-consume-48-7-kwh-por-kilo-de-hidrogeno-y-proyecta-52-000-horas-de-vida-util/",
+      "alcance": "mundo",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    },
+    {
+      "id": "2026-12-03-armada-fiscalizacion-naves-estrecho-magallanes",
+      "titulo": "Autoridad Marítima refuerza la fiscalización de naves en el Estrecho de Magallanes",
+      "resumen": "La Armada desplegó la unidad LPM 4407 \"Cabo Froward\" en el sector Agua Fresca del Estrecho de Magallanes para el control permanente de naves nacionales y extranjeras. La unidad depende de la Gobernación Marítima de Punta Arenas y se suma a faros, estaciones de radio costeras, capitanías de puerto y retenes de policía marítima.",
+      "fecha": "2026-12-03",
+      "categoria": "industria",
+      "fuente": "Armada de Chile",
+      "url": "https://www.armada.cl/autoridad-maritima-refuerza-la-fiscalizacion-de-naves-en-el-estrecho-de",
+      "alcance": "magallanes",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    }
+  ],
+  "decisiones": [
+    {
+      "id": "2026-12-04-pecom-comodoro-rivadavia-explosion-residuos-mar",
+      "estado": "publicada",
+      "categoria": "medioambiente",
+      "alcance": "mundo",
+      "fecha": "2026-12-06T12:39:46+00:00"
+    },
+    {
+      "id": "2026-12-04-argentina-sanciona-subsea7-fondos-navitas-sea-lion",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-06T12:39:25+00:00"
+    },
+    {
+      "id": "2026-12-04-acera-cinco-prioridades-electrificar-chile",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "chile",
+      "fecha": "2026-12-06T12:39:18+00:00"
+    },
+    {
+      "id": "2026-12-04-magallanica-airlines-sociedad-nueva-aerolinea",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-05T11:58:08+00:00"
+    },
+    {
+      "id": "2026-12-04-inach-piloto-hidrogeno-verde-base-escudero-permisos",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "magallanes",
+      "fecha": "2026-12-05T11:57:56+00:00"
+    },
+    {
+      "id": "2026-12-04-chile-5000-buses-electricos",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "chile",
+      "fecha": "2026-12-05T11:57:46+00:00"
+    },
+    {
+      "id": "2026-12-04-centolla-magallanes-desembarques-suben-20",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-05T11:57:36+00:00"
+    },
+    {
+      "id": "2026-12-03-noruega-paraliza-datacenter-ia-buho-real",
+      "estado": "publicada",
+      "categoria": "digital",
+      "alcance": "mundo",
+      "fecha": "2026-12-04T11:14:04+00:00"
+    },
+    {
+      "id": "2026-12-03-inach-cierra-expedicion-invierno-inicia-campana-estival",
+      "estado": "publicada",
+      "categoria": "innovacion",
+      "alcance": "magallanes",
+      "fecha": "2026-12-04T11:13:37+00:00"
+    },
+    {
+      "id": "2026-12-03-fach-twin-otter-c130-glaciar-union-vinson",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-04T11:13:14+00:00"
+    },
+    {
+      "id": "2026-12-03-chile-x-chile-conectar-magallanes-carretera-austral",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-04T11:13:07+00:00"
+    },
+    {
+      "id": "2026-12-01-google-paraliza-datacenter-valonia-agua-sambre",
+      "estado": "publicada",
+      "categoria": "digital",
+      "alcance": "mundo",
+      "fecha": "2026-12-03T11:17:01+00:00"
+    },
+    {
+      "id": "2026-12-02-nutrisco-recylink-residuos-pesqueros-porvenir",
+      "estado": "publicada",
+      "categoria": "medioambiente",
+      "alcance": "magallanes",
+      "fecha": "2026-12-03T11:16:42+00:00"
+    },
+    {
+      "id": "2026-12-02-hif-idemitsu-e-gasolina-haru-oni-japon",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "magallanes",
+      "fecha": "2026-12-03T11:16:31+00:00"
+    },
+    {
+      "id": "2026-12-02-chile-13-1-gw-fotovoltaicos-1-3-gw-almacenamiento",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "chile",
+      "fecha": "2026-12-03T11:16:14+00:00"
+    },
+    {
+      "id": "2026-12-02-argentina-campana-antartica-2026-2027-buques-petrel",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "mundo",
+      "fecha": "2026-12-03T11:16:05+00:00"
+    },
+    {
+      "id": "2026-11-30-china-ducto-hidrogeno-195-km-entra-operacion",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-02T10:52:58+00:00"
+    },
+    {
+      "id": "2026-12-01-eeuu-congreso-aprueba-baaja-permisos-datacenters",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-02T10:52:39+00:00"
+    },
+    {
+      "id": "2026-12-02-ue-boom-datacenters-demanda-equivalente-espana",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-02T10:52:32+00:00"
+    },
+    {
+      "id": "2026-11-30-sierra-club-datacenters-15-anos-progreso-climatico",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-12-01T11:14:43+00:00"
+    },
+    {
+      "id": "2026-11-30-puertos-mas-contaminados-europa-electrificar-barcos",
+      "estado": "publicada",
+      "categoria": "medioambiente",
+      "alcance": "mundo",
+      "fecha": "2026-12-01T11:14:22+00:00"
+    },
+    {
+      "id": "2026-11-30-encuentro-empresarial-magallanes-170-empresas",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-12-01T11:14:08+00:00"
+    },
+    {
+      "id": "2026-10-16-trineo-de-viento-antartida-espanol",
+      "estado": "publicada",
+      "categoria": "innovacion",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:48+00:00"
+    },
+    {
+      "id": "2026-11-28-fap-base-frei-antartica-vuelos",
+      "estado": "publicada",
+      "categoria": "industria",
+      "alcance": "magallanes",
+      "fecha": "2026-11-30T10:46:36+00:00"
+    },
+    {
+      "id": "2026-11-29-irlanda-datacenters-17-millones-toneladas-co2",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:25+00:00"
+    },
+    {
+      "id": "2026-11-30-portugal-pracana-central-hibrida-solar-hidraulica",
+      "estado": "publicada",
+      "categoria": "energias",
+      "alcance": "mundo",
+      "fecha": "2026-11-30T10:46:11+00:00"
+    }
+  ]
 }
