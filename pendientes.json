@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-05-plan-salmon-2050-27-concesiones-magallanes",
-            "titulo": "Plan Salmón 2050 acuerda agilizar 27 concesiones con evaluación ambiental aprobada en Magallanes",
-            "resumen": "En sesión realizada en Río Verde el 4 de diciembre se acordaron cinco medidas prioritarias, entre ellas destrabar 27 concesiones salmoneras con calificación ambiental favorable. También se planteó terminar la reconfiguración de la reserva nacional Kawésqar, reclasificar el área marina de Las Guaitecas y resolver traslapes con espacios costeros de pueblos originarios (ECMPO).",
-            "fecha": "2026-12-05",
-            "categoria": "industria",
-            "fuente": "La Prensa Austral",
-            "url": "https://laprensaaustral.cl/2026/12/05/plan-salmon-2050-acordo-agilizar-27-concesiones-con-evaluacion-ambiental-aprobada-en-magallanes/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-04-ue-271-millones-138-mw-electrolizadores",
             "titulo": "La UE firma 271 millones de euros para 138 MW de electrolizadores de hidrógeno verde",
             "resumen": "La Comisión Europea firmó ayudas del Fondo de Innovación con cinco proyectos en Dinamarca, Alemania, Noruega y España. Producirán 189.000 toneladas de hidrógeno renovable en diez años y evitarán 1,3 Mt de CO2e. De once proyectos seleccionados en mayo, seis se retiraron; la oferta más baja fue de 0,62 €/kg.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-05-plan-salmon-2050-27-concesiones-magallanes",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-07T11:01:01+00:00"
+        },
         {
             "id": "2026-12-06-andalucia-hidrogeno-306-mw-de-6000-anunciados",
             "estado": "publicada",
