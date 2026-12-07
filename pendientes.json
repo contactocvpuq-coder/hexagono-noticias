@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-06-andalucia-hidrogeno-306-mw-de-6000-anunciados",
-            "titulo": "Hidrógeno verde en Andalucía: solo 306 MW en obra u operación de 6.000 MW anunciados",
-            "resumen": "Un informe del Clúster Andaluz del Hidrógeno cuenta unos 6.000 MW anunciados desde 2020, pero solo el 5% está en construcción u operación, casi todo en la planta Onuba de Huelva. El principal freno es la falta de compradores; el hidrógeno renovable costó cerca de 8 €/kg en la UE en 2024, cuatro veces el fósil.",
-            "fecha": "2026-12-06",
-            "categoria": "energias",
-            "fuente": "Moncloa.com",
-            "url": "https://www.moncloa.com/2026/12/06/hidrogeno-verde-andalucia-huelva-mw-3482085/",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-12-05-plan-salmon-2050-27-concesiones-magallanes",
             "titulo": "Plan Salmón 2050 acuerda agilizar 27 concesiones con evaluación ambiental aprobada en Magallanes",
             "resumen": "En sesión realizada en Río Verde el 4 de diciembre se acordaron cinco medidas prioritarias, entre ellas destrabar 27 concesiones salmoneras con calificación ambiental favorable. También se planteó terminar la reconfiguración de la reserva nacional Kawésqar, reclasificar el área marina de Las Guaitecas y resolver traslapes con espacios costeros de pueblos originarios (ECMPO).",
@@ -35,6 +24,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-06-andalucia-hidrogeno-306-mw-de-6000-anunciados",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-07T11:00:49+00:00"
+        },
         {
             "id": "2026-12-07-vinson-estacion-meteorologica-mas-alta-chile",
             "estado": "publicada",
