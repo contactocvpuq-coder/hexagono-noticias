@@ -1,5 +1,52 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-08-ue-triplicar-centros-datos-agua-76000-millones-litros",
+      "titulo": "Europa quiere triplicar sus centros de datos para IA, pero el agua para enfriarlos preocupa",
+      "resumen": "La Comisión Europea estima que los centros de datos de la UE usaron 76.000 millones de litros de agua en 2025 y la UE quiere al menos triplicar su capacidad en cinco a siete años. Bruselas calcula que faltan 23.000 millones de euros al año solo para aplicar las leyes de agua vigentes. España usó 0,70 m3 por MWh en 2024, sobre el promedio europeo de 0,58.",
+      "fecha": "2026-12-08",
+      "categoria": "digital",
+      "fuente": "Euronews",
+      "url": "https://es.euronews.com/2026/12/08/europa-impulsa-la-ia-entre-crecientes-carencias-de-inversion-hidrica",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-07-ejercito-reconocimiento-756-km-ruta-8-aysen-magallanes",
+      "titulo": "Ejército inicia reconocimiento de 756 km para la futura Ruta 8 entre Aysén y Magallanes",
+      "resumen": "La operación recorre el flanco occidental del Campo de Hielo Sur entre Punta Pisagua y Puerto Natales, tramo hoy sin conexión vial, durante el verano 2026-2027. Sigue el trazado proyectado de la Ruta 8 del MOP. En diciembre, tres grupos cubrirán unos 40 km a pie hasta el canal Bernardo y la V División explorará unos 70 km desde bahía Talcahuano.",
+      "fecha": "2026-12-07",
+      "categoria": "industria",
+      "fuente": "Ovejero Noticias",
+      "url": "https://www.ovejeronoticias.cl/2026/12/ejercito-inicia-reconocimiento-de-756-kilometros-para-la-futura-ruta-8-que-unira-directamente-las-regiones-de-aysen-y-magallanes/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-07-panthalassa-data-center-flotante-punta-arenas",
+      "titulo": "Startup estadounidense proyecta un data center flotante impulsado por olas en Punta Arenas",
+      "resumen": "Panthalassa propone una fábrica de centros de datos flotantes autónomos cerca de Punta Arenas, alimentados con energía de las olas y enfriados con agua de mar. La primera etapa pide 20 hectáreas de costa y desde 2028 podría crecer a 500 ha o más. Ministros de Ciencia, Hacienda y Economía se reunieron con la empresa; el proyecto aún no está cerrado.",
+      "fecha": "2026-12-07",
+      "categoria": "digital",
+      "fuente": "ITV Patagonia",
+      "url": "https://www.itvpatagonia.com/noticias/regional/07-12-2026/startup-estadounidense-proyecta-instalar-un-data-center-flotante-en-punta-arenas/",
+      "alcance": "magallanes",
+      "traducida": false,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-06-peru-expedicion-antar-xxxiii-rey-jorge-punta-arenas",
+      "titulo": "Perú vuelve a la Antártida con 28 integrantes y apoyo logístico desde Punta Arenas",
+      "resumen": "El Ministerio de Defensa peruano autorizó al Ejército a participar en la expedición científica ANTAR XXXIII, con USD 220 mil para viajes y estadías portuarias en Chile y Argentina. Son 28 cupos para abrir y mantener la estación Machu Picchu en la isla Rey Jorge durante el verano 2026-2027, con Punta Arenas como centro logístico y regreso previsto entre febrero y marzo de 2027.",
+      "fecha": "2026-12-06",
+      "categoria": "innovacion",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/peru/2026/12/06/peru-vuelve-a-la-antartida-destinara-usd-220-mil-a-nueva-mision-cientifica-en-la-isla-rey-jorge-que-busca/",
+      "alcance": "mundo",
+      "traducida": false
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-03-noruega-paraliza-datacenter-ia-buho-real",
