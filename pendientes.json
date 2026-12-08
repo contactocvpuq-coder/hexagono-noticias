@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-07-panthalassa-data-center-flotante-punta-arenas",
-            "titulo": "Startup estadounidense proyecta un data center flotante impulsado por olas en Punta Arenas",
-            "resumen": "Panthalassa propone una fábrica de centros de datos flotantes autónomos cerca de Punta Arenas, alimentados con energía de las olas y enfriados con agua de mar. La primera etapa pide 20 hectáreas de costa y desde 2028 podría crecer a 500 ha o más. Ministros de Ciencia, Hacienda y Economía se reunieron con la empresa; el proyecto aún no está cerrado.",
-            "fecha": "2026-12-07",
-            "categoria": "digital",
-            "fuente": "ITV Patagonia",
-            "url": "https://www.itvpatagonia.com/noticias/regional/07-12-2026/startup-estadounidense-proyecta-instalar-un-data-center-flotante-en-punta-arenas/",
-            "alcance": "magallanes",
-            "traducida": false,
-            "seguimiento": "Datacenters y emisiones"
-        },
-        {
             "id": "2026-12-06-peru-expedicion-antar-xxxiii-rey-jorge-punta-arenas",
             "titulo": "Perú vuelve a la Antártida con 28 integrantes y apoyo logístico desde Punta Arenas",
             "resumen": "El Ministerio de Defensa peruano autorizó al Ejército a participar en la expedición científica ANTAR XXXIII, con USD 220 mil para viajes y estadías portuarias en Chile y Argentina. Son 28 cupos para abrir y mantener la estación Machu Picchu en la isla Rey Jorge durante el verano 2026-2027, con Punta Arenas como centro logístico y regreso previsto entre febrero y marzo de 2027.",
@@ -25,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-07-panthalassa-data-center-flotante-punta-arenas",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "magallanes",
+            "fecha": "2026-12-08T11:13:42+00:00"
+        },
         {
             "id": "2026-12-07-ejercito-reconocimiento-756-km-ruta-8-aysen-magallanes",
             "estado": "publicada",
