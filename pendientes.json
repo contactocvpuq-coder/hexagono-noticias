@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-07-ejercito-reconocimiento-756-km-ruta-8-aysen-magallanes",
-            "titulo": "Ejército inicia reconocimiento de 756 km para la futura Ruta 8 entre Aysén y Magallanes",
-            "resumen": "La operación recorre el flanco occidental del Campo de Hielo Sur entre Punta Pisagua y Puerto Natales, tramo hoy sin conexión vial, durante el verano 2026-2027. Sigue el trazado proyectado de la Ruta 8 del MOP. En diciembre, tres grupos cubrirán unos 40 km a pie hasta el canal Bernardo y la V División explorará unos 70 km desde bahía Talcahuano.",
-            "fecha": "2026-12-07",
-            "categoria": "industria",
-            "fuente": "Ovejero Noticias",
-            "url": "https://www.ovejeronoticias.cl/2026/12/ejercito-inicia-reconocimiento-de-756-kilometros-para-la-futura-ruta-8-que-unira-directamente-las-regiones-de-aysen-y-magallanes/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-07-panthalassa-data-center-flotante-punta-arenas",
             "titulo": "Startup estadounidense proyecta un data center flotante impulsado por olas en Punta Arenas",
             "resumen": "Panthalassa propone una fábrica de centros de datos flotantes autónomos cerca de Punta Arenas, alimentados con energía de las olas y enfriados con agua de mar. La primera etapa pide 20 hectáreas de costa y desde 2028 podría crecer a 500 ha o más. Ministros de Ciencia, Hacienda y Economía se reunieron con la empresa; el proyecto aún no está cerrado.",
@@ -36,6 +25,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-07-ejercito-reconocimiento-756-km-ruta-8-aysen-magallanes",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-08T11:13:06+00:00"
+        },
         {
             "id": "2026-12-08-ue-triplicar-centros-datos-agua-76000-millones-litros",
             "estado": "publicada",
