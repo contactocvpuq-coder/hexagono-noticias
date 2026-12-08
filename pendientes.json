@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-06-peru-expedicion-antar-xxxiii-rey-jorge-punta-arenas",
-            "titulo": "Perú vuelve a la Antártida con 28 integrantes y apoyo logístico desde Punta Arenas",
-            "resumen": "El Ministerio de Defensa peruano autorizó al Ejército a participar en la expedición científica ANTAR XXXIII, con USD 220 mil para viajes y estadías portuarias en Chile y Argentina. Son 28 cupos para abrir y mantener la estación Machu Picchu en la isla Rey Jorge durante el verano 2026-2027, con Punta Arenas como centro logístico y regreso previsto entre febrero y marzo de 2027.",
-            "fecha": "2026-12-06",
+            "estado": "publicada",
             "categoria": "innovacion",
-            "fuente": "Infobae",
-            "url": "https://www.infobae.com/peru/2026/12/06/peru-vuelve-a-la-antartida-destinara-usd-220-mil-a-nueva-mision-cientifica-en-la-isla-rey-jorge-que-busca/",
             "alcance": "mundo",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-08T11:13:50+00:00"
+        },
         {
             "id": "2026-12-07-panthalassa-data-center-flotante-punta-arenas",
             "estado": "publicada",
