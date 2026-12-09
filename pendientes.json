@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-08-openai-anthropic-miden-avance-ia-discrepan-frenar",
-            "titulo": "OpenAI y Anthropic publican cómo miden el avance de su IA, pero discrepan sobre cuándo frenar",
-            "resumen": "Ambas empresas publicaron datos sobre la velocidad de mejora de sus modelos; Google no ha publicado ninguna métrica. OpenAI suspendió parte de su entrenamiento en agosto y septiembre, y Anthropic aplazó su próxima tanda a enero. Dario Amodei apoyaría una pausa global solo si China participa.",
-            "fecha": "2026-12-08",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "Euronews (AFP)",
-            "url": "https://es.euronews.com/2026/12/08/openai-y-anthropic-miden-su-avance-en-ia-pero-discrepan-sobre-frenar",
             "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "IA"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-09T11:09:06+00:00"
+        },
         {
             "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
             "estado": "publicada",
