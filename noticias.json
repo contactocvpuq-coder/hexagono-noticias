@@ -11,6 +11,18 @@
         "alcance": "mundo"
     },
     {
+        "id": "2026-12-08-openai-anthropic-miden-avance-ia-discrepan-frenar",
+        "titulo": "OpenAI y Anthropic publican cómo miden el avance de su IA, pero discrepan sobre cuándo frenar",
+        "resumen": "Ambas empresas publicaron datos sobre la velocidad de mejora de sus modelos; Google no ha publicado ninguna métrica. OpenAI suspendió parte de su entrenamiento en agosto y septiembre, y Anthropic aplazó su próxima tanda a enero. Dario Amodei apoyaría una pausa global solo si China participa.",
+        "fecha": "2026-12-08",
+        "categoria": "digital",
+        "fuente": "Euronews (AFP)",
+        "url": "https://es.euronews.com/2026/12/08/openai-y-anthropic-miden-su-avance-en-ia-pero-discrepan-sobre-frenar",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "IA"
+    },
+    {
         "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
         "titulo": "Microsoft pide al Congreso de EE.UU. una ley que prohíba los usos más peligrosos de la IA antes de mediados de 2027",
         "resumen": "Brad Smith, presidente de Microsoft, propuso cinco puntos: prohibir IA diseñada para romper cifrado y la automejora recursiva sin control humano, evaluaciones estatales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de sus clientes, como hacen los bancos.",
