@@ -1,5 +1,41 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-08-agujero-ozono-antartida-se-cierra-27-millones-km2",
+      "titulo": "Se cierra el agujero de ozono sobre la Antártida tras alcanzar 27,4 millones de km², el tercero más grande",
+      "resumen": "Copernicus informó que el agujero de ozono antártico se cerró el 5 de diciembre. En septiembre llegó a 27,44 millones de km², el tercero mayor desde 1979, por efecto del clima y no de más químicos. Gracias al Protocolo de Montreal, se espera que la capa sobre la Antártida se recupere a niveles de 1980 hacia 2066.",
+      "fecha": "2026-12-08",
+      "categoria": "medioambiente",
+      "fuente": "Euronews",
+      "url": "https://es.euronews.com/2026/12/08/el-agujero-de-ozono-sobre-la-antartida-se-cierra-al-debilitarse-el-vortice-polar",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
+      "titulo": "Microsoft pide al Congreso de EE.UU. una ley que prohíba los usos más peligrosos de la IA antes de mediados de 2027",
+      "resumen": "Brad Smith, presidente de Microsoft, propuso cinco puntos: prohibir IA diseñada para romper cifrado y la automejora recursiva sin control humano, evaluaciones estatales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de sus clientes, como hacen los bancos.",
+      "fecha": "2026-12-08",
+      "categoria": "digital",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "IA"
+    },
+    {
+      "id": "2026-12-08-openai-anthropic-miden-avance-ia-discrepan-frenar",
+      "titulo": "OpenAI y Anthropic publican cómo miden el avance de su IA, pero discrepan sobre cuándo frenar",
+      "resumen": "Ambas empresas publicaron datos sobre la velocidad de mejora de sus modelos; Google no ha publicado ninguna métrica. OpenAI suspendió parte de su entrenamiento en agosto y septiembre, y Anthropic aplazó su próxima tanda a enero. Dario Amodei apoyaría una pausa global solo si China participa.",
+      "fecha": "2026-12-08",
+      "categoria": "digital",
+      "fuente": "Euronews (AFP)",
+      "url": "https://es.euronews.com/2026/12/08/openai-y-anthropic-miden-su-avance-en-ia-pero-discrepan-sobre-frenar",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "IA"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-06-peru-expedicion-antar-xxxiii-rey-jorge-punta-arenas",
