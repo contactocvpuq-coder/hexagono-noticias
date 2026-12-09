@@ -11,6 +11,18 @@
         "alcance": "mundo"
     },
     {
+        "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
+        "titulo": "Microsoft pide al Congreso de EE.UU. una ley que prohíba los usos más peligrosos de la IA antes de mediados de 2027",
+        "resumen": "Brad Smith, presidente de Microsoft, propuso cinco puntos: prohibir IA diseñada para romper cifrado y la automejora recursiva sin control humano, evaluaciones estatales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de sus clientes, como hacen los bancos.",
+        "fecha": "2026-12-08",
+        "categoria": "digital",
+        "fuente": "Xataka",
+        "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "IA"
+    },
+    {
         "id": "2026-12-08-ue-triplicar-centros-datos-agua-76000-millones-litros",
         "titulo": "Europa quiere triplicar sus centros de datos para IA, pero el agua para enfriarlos preocupa",
         "resumen": "La Comisión Europea estima que los centros de datos de la UE usaron 76.000 millones de litros de agua en 2025 y la UE quiere al menos triplicar su capacidad en cinco a siete años. Bruselas calcula que faltan 23.000 millones de euros al año solo para aplicar las leyes de agua vigentes. España usó 0,70 m3 por MWh en 2024, sobre el promedio europeo de 0,58.",
