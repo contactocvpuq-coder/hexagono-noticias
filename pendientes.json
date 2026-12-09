@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
-            "titulo": "Microsoft pide al Congreso de EE.UU. una ley que prohíba los usos más peligrosos de la IA antes de mediados de 2027",
-            "resumen": "Brad Smith, presidente de Microsoft, propuso cinco puntos: prohibir IA diseñada para romper cifrado y la automejora recursiva sin control humano, evaluaciones estatales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de sus clientes, como hacen los bancos.",
-            "fecha": "2026-12-08",
-            "categoria": "digital",
-            "fuente": "Xataka",
-            "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-            "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "IA"
-        },
-        {
             "id": "2026-12-08-openai-anthropic-miden-avance-ia-discrepan-frenar",
             "titulo": "OpenAI y Anthropic publican cómo miden el avance de su IA, pero discrepan sobre cuándo frenar",
             "resumen": "Ambas empresas publicaron datos sobre la velocidad de mejora de sus modelos; Google no ha publicado ninguna métrica. OpenAI suspendió parte de su entrenamiento en agosto y septiembre, y Anthropic aplazó su próxima tanda a enero. Dario Amodei apoyaría una pausa global solo si China participa.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-08-microsoft-pide-ley-prohibir-usos-peligrosos-ia",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "mundo",
+            "fecha": "2026-12-09T11:08:59+00:00"
+        },
         {
             "id": "2026-12-08-agujero-ozono-antartida-se-cierra-27-millones-km2",
             "estado": "publicada",
