@@ -23,6 +23,18 @@
         "seguimiento": "Antártica"
     },
     {
+        "id": "2026-12-09-valonia-rechaza-datacenter-google-ecaussinnes",
+        "titulo": "Bélgica frena otro centro de datos de Google por su alto consumo eléctrico",
+        "resumen": "Valonia negó el permiso a un centro de datos de Google en Ecaussinnes (Bélgica) porque su demanda eléctrica pasó de 62 MW a 160 MW durante la tramitación. Es el segundo proyecto de Google frenado en la región tras el de Farciennes, mientras la UE busca triplicar su capacidad de centros de datos en siete años.",
+        "fecha": "2026-12-09",
+        "categoria": "digital",
+        "fuente": "Euronews",
+        "url": "https://es.euronews.com/2026/12/09/valonia-rechaza-otro-centro-datos-google-belgica-tras-disparar-consumo-electrico-previsto",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-09-atlas-estepa-solar-arranque-negro-baterias",
         "titulo": "Atlas logra en Chile el primer arranque en negro con baterías a gran escala",
         "resumen": "Atlas Renewable Energy aisló 20 MW de su complejo Estepa Solar (María Elena, Antofagasta) y logró energizar una red propia solo con baterías, sin apoyo externo: tres unidades operaron en modo grid-forming y una cuarta se sincronizó. Chile suma 3.672 MW de baterías operando y 4.837 MW en construcción.",
