@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-09-valonia-rechaza-datacenter-google-ecaussinnes",
-            "titulo": "Bélgica frena otro centro de datos de Google por su alto consumo eléctrico",
-            "resumen": "Valonia negó el permiso a un centro de datos de Google en Ecaussinnes (Bélgica) porque su demanda eléctrica pasó de 62 MW a 160 MW durante la tramitación. Es el segundo proyecto de Google frenado en la región tras el de Farciennes, mientras la UE busca triplicar su capacidad de centros de datos en siete años.",
-            "fecha": "2026-12-09",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "Euronews",
-            "url": "https://es.euronews.com/2026/12/09/valonia-rechaza-otro-centro-datos-google-belgica-tras-disparar-consumo-electrico-previsto",
             "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-10T10:54:41+00:00"
+        },
         {
             "id": "2026-12-09-atlas-estepa-solar-arranque-negro-baterias",
             "estado": "publicada",
