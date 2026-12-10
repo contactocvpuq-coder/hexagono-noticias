@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-09-almirante-viel-ayudas-navegacion-mar-weddell",
-            "titulo": "Rompehielos Almirante Viel amplía las ayudas a la navegación en el mar de Weddell",
-            "resumen": "El rompehielos Almirante Viel opera en el oeste del mar de Weddell rompiendo hielo de más de un metro e instaló balizas en las islas Paulette y Ercilla. Seguirá hacia isla Ross para evaluar señalización donde hoy no existe, con personal del SHOA, INACH, científicos checos y la Gobernación Marítima de Punta Arenas a bordo.",
-            "fecha": "2026-12-09",
-            "categoria": "industria",
-            "fuente": "Armada de Chile",
-            "url": "https://www.armada.cl/rompehielosalmirantevielamplareddeayudasalanavegacinenmardeweddell",
-            "alcance": "magallanes",
-            "traducida": false,
-            "seguimiento": "Antártica"
-        },
-        {
             "id": "2026-12-09-atlas-estepa-solar-arranque-negro-baterias",
             "titulo": "Atlas logra en Chile el primer arranque en negro con baterías a gran escala",
             "resumen": "Atlas Renewable Energy aisló 20 MW de su complejo Estepa Solar (María Elena, Antofagasta) y logró energizar una red propia solo con baterías, sin apoyo externo: tres unidades operaron en modo grid-forming y una cuarta se sincronizó. Chile suma 3.672 MW de baterías operando y 4.837 MW en construcción.",
@@ -37,6 +25,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-09-almirante-viel-ayudas-navegacion-mar-weddell",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-10T10:54:15+00:00"
+        },
         {
             "id": "2026-12-10-ue-recorta-subasta-banco-europeo-hidrogeno",
             "estado": "publicada",
