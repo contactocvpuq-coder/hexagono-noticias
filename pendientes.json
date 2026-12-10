@@ -1,5 +1,52 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-10-ue-recorta-subasta-banco-europeo-hidrogeno",
+      "titulo": "Bruselas recorta a menos de la mitad la nueva subasta de hidrógeno verde",
+      "resumen": "La cuarta subasta del Banco Europeo del Hidrógeno tendrá 500 millones de euros, cerca de 60% menos que la ronda anterior, tras el retiro de muchos proyectos adjudicados. Precio máximo de 4 €/kg, electrolizadores de al menos 5 MW y 75% fuera de China; las ofertas cierran el 18 de febrero de 2027.",
+      "fecha": "2026-12-10",
+      "categoria": "energias",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/bruselas-recorta-a-menos-de-la-mitad-el-dinero-de-la-nueva-subasta-de-hidrogeno-tras-la-espantada-de-muchos-proyectos/",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-09-almirante-viel-ayudas-navegacion-mar-weddell",
+      "titulo": "Rompehielos Almirante Viel amplía las ayudas a la navegación en el mar de Weddell",
+      "resumen": "El rompehielos Almirante Viel opera en el oeste del mar de Weddell rompiendo hielo de más de un metro e instaló balizas en las islas Paulette y Ercilla. Seguirá hacia isla Ross para evaluar señalización donde hoy no existe, con personal del SHOA, INACH, científicos checos y la Gobernación Marítima de Punta Arenas a bordo.",
+      "fecha": "2026-12-09",
+      "categoria": "industria",
+      "fuente": "Armada de Chile",
+      "url": "https://www.armada.cl/rompehielosalmirantevielamplareddeayudasalanavegacinenmardeweddell",
+      "alcance": "magallanes",
+      "traducida": false,
+      "seguimiento": "Antártica"
+    },
+    {
+      "id": "2026-12-09-atlas-estepa-solar-arranque-negro-baterias",
+      "titulo": "Atlas logra en Chile el primer arranque en negro con baterías a gran escala",
+      "resumen": "Atlas Renewable Energy aisló 20 MW de su complejo Estepa Solar (María Elena, Antofagasta) y logró energizar una red propia solo con baterías, sin apoyo externo: tres unidades operaron en modo grid-forming y una cuarta se sincronizó. Chile suma 3.672 MW de baterías operando y 4.837 MW en construcción.",
+      "fecha": "2026-12-09",
+      "categoria": "energias",
+      "fuente": "Reporte Sostenible",
+      "url": "https://reportesostenible.cl/blog/atlas-renewable-energy-logra-por-primera-vez-encender-una-red-electrica-propia-con-baterias/",
+      "alcance": "chile",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-09-valonia-rechaza-datacenter-google-ecaussinnes",
+      "titulo": "Bélgica frena otro centro de datos de Google por su alto consumo eléctrico",
+      "resumen": "Valonia negó el permiso a un centro de datos de Google en Ecaussinnes (Bélgica) porque su demanda eléctrica pasó de 62 MW a 160 MW durante la tramitación. Es el segundo proyecto de Google frenado en la región tras el de Farciennes, mientras la UE busca triplicar su capacidad de centros de datos en siete años.",
+      "fecha": "2026-12-09",
+      "categoria": "digital",
+      "fuente": "Euronews",
+      "url": "https://es.euronews.com/2026/12/09/valonia-rechaza-otro-centro-datos-google-belgica-tras-disparar-consumo-electrico-previsto",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "Datacenters y emisiones"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-08-openai-anthropic-miden-avance-ia-discrepan-frenar",
