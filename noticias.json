@@ -23,6 +23,17 @@
         "seguimiento": "Antártica"
     },
     {
+        "id": "2026-12-09-atlas-estepa-solar-arranque-negro-baterias",
+        "titulo": "Atlas logra en Chile el primer arranque en negro con baterías a gran escala",
+        "resumen": "Atlas Renewable Energy aisló 20 MW de su complejo Estepa Solar (María Elena, Antofagasta) y logró energizar una red propia solo con baterías, sin apoyo externo: tres unidades operaron en modo grid-forming y una cuarta se sincronizó. Chile suma 3.672 MW de baterías operando y 4.837 MW en construcción.",
+        "fecha": "2026-12-09",
+        "categoria": "energias",
+        "fuente": "Reporte Sostenible",
+        "url": "https://reportesostenible.cl/blog/atlas-renewable-energy-logra-por-primera-vez-encender-una-red-electrica-propia-con-baterias/",
+        "traducida": false,
+        "alcance": "chile"
+    },
+    {
         "id": "2026-12-08-agujero-ozono-antartida-se-cierra-27-millones-km2",
         "titulo": "Se cierra el agujero de ozono sobre la Antártida tras alcanzar 27,4 millones de km², el tercero más grande",
         "resumen": "Copernicus informó que el agujero de ozono antártico se cerró el 5 de diciembre. En septiembre llegó a 27,44 millones de km², el tercero mayor desde 1979, por efecto del clima y no de más químicos. Gracias al Protocolo de Montreal, se espera que la capa sobre la Antártida se recupere a niveles de 1980 hacia 2066.",
