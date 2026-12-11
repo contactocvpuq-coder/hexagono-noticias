@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-11-naval-group-propone-scorpene-armada-chile-sustituir-209",
-            "titulo": "Naval Group ofrece el Scorpène a la Armada de Chile para reemplazar sus submarinos clase 209/1400L",
-            "resumen": "La francesa Naval Group propuso su submarino Scorpène para el futuro programa chileno de sustitución de los 209/1400L. Plantea sumar a la industria nacional (Asmar, Sisdef, Asimet, Asenav y universidades). Asmar Talcahuano ya ha modernizado los dos Scorpène chilenos con su apoyo, y ambas firmaron hace poco un memorándum sobre sistemas navales no tripulados.",
-            "fecha": "2026-12-11",
+            "estado": "publicada",
             "categoria": "industria",
-            "fuente": "Infodefensa",
-            "url": "https://www.infodefensa.com/texto-diario/mostrar/6128175/naval-group-propone-scorpene-armada-chile-sustituir-submarinos-clase-209-1400l",
             "alcance": "chile",
-            "traducida": false,
-            "sugeridaPor": "Carlos"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-11T19:36:23+00:00"
+        },
         {
             "id": "2026-12-11-ferquiastur-30-camiones-electricos-iveco-s-eway-asturias",
             "estado": "publicada",
