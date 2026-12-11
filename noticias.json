@@ -1,5 +1,17 @@
 [
     {
+        "id": "2026-12-10-pampa-energia-data-center-ia-patagonia-10000-millones",
+        "titulo": "Pampa Energía planea un data center de IA en la Patagonia argentina por unos USD 10.000 millones",
+        "resumen": "Pampa Energía y el fondo Kaszek afinan un centro de datos de IA en la Patagonia argentina con una inversión de unos USD 10.000 millones, según fuentes citadas por Infobae. El proyecto postularía al régimen RIGI, contaría con 800 MW disponibles y terrenos en la cuenca neuquina, y el anuncio podría formalizarse el lunes 14 de diciembre.",
+        "fecha": "2026-12-10",
+        "categoria": "digital",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-10-openai-mide-energia-agua-por-consulta-chatgpt",
         "titulo": "OpenAI mide cuánta energía y agua consume cada consulta a ChatGPT",
         "resumen": "OpenAI publicó un informe que estima en 0,33 Wh la electricidad mediana por consulta a ChatGPT (2,9 Wh de media) y en unos 0,002 ml el agua usada en sus centros de datos. Según la empresa, entre marzo y julio de 2026 el consumo medio de electricidad por consulta bajó 27% y el de agua 49%; el cálculo excluye el entrenamiento de modelos.",
