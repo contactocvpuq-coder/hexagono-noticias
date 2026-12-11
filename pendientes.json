@@ -1,5 +1,30 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-11-electric-hydrogen-electrolizador-200-mw-la-robla-green-leon",
+      "titulo": "Una empresa respaldada por Bill Gates fabricará el hidrógeno de la planta de e-metanol La Robla Green, en León",
+      "resumen": "Reolum eligió a Electric Hydrogen, empresa estadounidense respaldada por el fondo climático de Bill Gates, para suministrar por unos 185 millones de euros los electrolizadores PEM de 200 MW de La Robla Green (León, España). Producirán unas 28.000 t/año de hidrógeno verde para fabricar 140.000 t/año de e-metanol para transporte marítimo e industria, en un complejo de 850 millones de euros.",
+      "fecha": "2026-12-11",
+      "categoria": "energias",
+      "fuente": "Cinco Días",
+      "url": "https://cincodias.elpais.com/companias/2026-12-11/una-empresa-respaldada-por-bill-gates-fabricara-el-hidrogeno-de-la-gran-planta-de-combustible-verde-de-leon.html",
+      "alcance": "mundo",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    },
+    {
+      "id": "2026-12-11-ferquiastur-30-camiones-electricos-iveco-s-eway-asturias",
+      "titulo": "Transportista asturiana suma 30 camiones eléctricos IVECO con batería garantizada por 10 años o 1,2 millones de km",
+      "resumen": "Ferquiastur, empresa de Avilés que transporta mercancías peligrosas por toda España, recibió 10 camiones eléctricos IVECO S-eWay Artic y otros 20 llegarán a inicios de 2027. Tienen 480 kW, batería de 603 kWh y hasta 600 km de autonomía, y cargan del 20 al 80% en cerca de una hora a 350 kW. IVECO garantiza la batería por 10 años o 1.200.000 km; la empresa planea cargarlos con paneles solares.",
+      "fecha": "2026-12-11",
+      "categoria": "energias",
+      "fuente": "Híbridos y Eléctricos",
+      "url": "https://www.hibridosyelectricos.com/camiones/1200000-km-o-10-anos-de-garantia-asi-son-los-30-nuevos-camiones-electricos-de-iveco-en-espana_91179_102.html",
+      "alcance": "mundo",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-10-pampa-energia-data-center-ia-patagonia-10000-millones",
