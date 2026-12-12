@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-11-subsecretario-economia-no-da-por-cerrado-hidrogeno-verde-magallanes",
-            "titulo": "Subsecretario de Economía descarta dar por cerrado el hidrógeno verde en Magallanes",
-            "resumen": "En visita a la región, el subsecretario Karlfranz Koehler dijo que el hidrógeno verde ha madurado más lento de lo previsto y que hay que considerar el mercado, tras el retiro de H2 Magallanes de TotalEnergies, el cierre del centro NEMa y dos trimestres de contracción del PIB regional. Priorizó turismo y salmonicultura, y proyectó más de 150 cruceros y 70.000 visitantes en Punta Arenas esta temporada.",
-            "fecha": "2026-12-11",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "ITV Patagonia",
-            "url": "https://www.itvpatagonia.com/noticias/regional/11-12-2026/subsecretario-de-economia-descarta-dar-por-cerrado-el-hidrogeno-verde-en-magallanes/",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-12T10:49:20+00:00"
+        },
         {
             "id": "2026-12-11-irlanda-datacenters-23-por-ciento-electricidad-715-millones-hogares",
             "estado": "publicada",
