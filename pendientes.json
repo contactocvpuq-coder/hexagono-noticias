@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-11-nature-agua-centros-datos-eeuu-394-millones-litros-diarios",
-            "titulo": "Científicos cuantifican el agua de los centros de datos: 394 millones de litros diarios en EE. UU.",
-            "resumen": "Un preprint de la Universidad de California en Riverside estima que 1.451 centros de datos de EE. UU. consumieron unos 394 millones de litros al día en 2024, sumando el agua de las centrales que los abastecen. Un estudio del Pacific Institute halló que en 36 de 65 instalaciones se consume hasta el 94% del agua captada.",
-            "fecha": "2026-12-11",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/la-sed-de-la-inteligencia-artificial-los-cientificos-ponen-numeros-al-agua-que-consumen-los-centros-de-datos",
             "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-13T12:02:40+00:00"
+        },
         {
             "id": "2026-12-11-estudio-anthropic-ia-superar-humanos-2028",
             "estado": "publicada",
