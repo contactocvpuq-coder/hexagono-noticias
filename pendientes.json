@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-11-estudio-anthropic-ia-superar-humanos-2028",
-            "titulo": "Estudio de economistas de Anthropic y Stanford: la IA podría superar a los humanos en la mayoría de tareas cognitivas en 2028",
-            "resumen": "Cinco economistas de Anthropic y un investigador de Stanford proyectan que, sin frenos, la IA podría ser muy superior a los mejores humanos en la mayoría de tareas cognitivas a fines de 2028, impulsada por la automejora recursiva. Los autores reconocen gran incertidumbre en sus proyecciones.",
-            "fecha": "2026-12-11",
-            "categoria": "digital",
-            "fuente": "Euronews",
-            "url": "https://es.euronews.com/2026/12/11/la-ia-podria-superar-ampliamente-a-los-humanos-en-2028-segun-estudio-de-anthropic",
-            "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "IA"
-        },
-        {
             "id": "2026-12-11-nature-agua-centros-datos-eeuu-394-millones-litros-diarios",
             "titulo": "Científicos cuantifican el agua de los centros de datos: 394 millones de litros diarios en EE. UU.",
             "resumen": "Un preprint de la Universidad de California en Riverside estima que 1.451 centros de datos de EE. UU. consumieron unos 394 millones de litros al día en 2024, sumando el agua de las centrales que los abastecen. Un estudio del Pacific Institute halló que en 36 de 65 instalaciones se consume hasta el 94% del agua captada.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-11-estudio-anthropic-ia-superar-humanos-2028",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "mundo",
+            "fecha": "2026-12-13T12:02:17+00:00"
+        },
         {
             "id": "2026-12-12-punta-arenas-tres-cruceros-simultaneos-160-recaladas-temporada",
             "estado": "publicada",
