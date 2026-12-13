@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-12-punta-arenas-tres-cruceros-simultaneos-160-recaladas-temporada",
-            "titulo": "Punta Arenas recibe tres cruceros a la vez y Magallanes suma 160 recaladas en la temporada",
-            "resumen": "El lunes 14 recalan al mismo tiempo en Punta Arenas el Celebrity Equinox, el Costa Serena y el Stella Australis, con más de 5.000 pasajeros. La temporada regional tiene 160 recaladas programadas (116 en Punta Arenas, 33 en Puerto Williams), mientras Ushuaia recibió diez cruceros en un solo día.",
-            "fecha": "2026-12-12",
-            "categoria": "industria",
-            "fuente": "La Prensa Austral",
-            "url": "https://laprensaaustral.cl/2026/12/12/ushuaia-recibira-diez-cruceros-este-sabado-mientras-punta-arenas-alista-tres-recaladas-simultaneas-para-el-proximo-lunes/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-11-estudio-anthropic-ia-superar-humanos-2028",
             "titulo": "Estudio de economistas de Anthropic y Stanford: la IA podría superar a los humanos en la mayoría de tareas cognitivas en 2028",
             "resumen": "Cinco economistas de Anthropic y un investigador de Stanford proyectan que, sin frenos, la IA podría ser muy superior a los mejores humanos en la mayoría de tareas cognitivas a fines de 2028, impulsada por la automejora recursiva. Los autores reconocen gran incertidumbre en sus proyecciones.",
@@ -37,6 +26,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-12-punta-arenas-tres-cruceros-simultaneos-160-recaladas-temporada",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-13T12:02:03+00:00"
+        },
         {
             "id": "2026-12-12-amazon-google-microsoft-recurren-supremo-decreto-centros-datos",
             "estado": "publicada",
