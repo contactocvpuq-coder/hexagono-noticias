@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-12-subsidio-electrico-magallanes-14000-hogares-sexta-convocatoria",
-            "titulo": "Subsidio Eléctrico: Magallanes proyecta cerca de 14 mil hogares beneficiados en la sexta convocatoria",
-            "resumen": "La sexta convocatoria del Subsidio Eléctrico está abierta hasta el 23 de diciembre para hogares del 40% más vulnerable del Registro Social de Hogares. En Magallanes se estima que unos 14 mil hogares recibirán el descuento en su boleta durante el primer semestre de 2027, con montos de $18.216 a $32.790 por semestre.",
-            "fecha": "2026-12-12",
+            "estado": "descartada",
             "categoria": "energias",
-            "fuente": "Radio Polar",
-            "url": "https://www.radiopolar.com/subsidio-electrico-magallanes-proyecta-14-mil-hogares-beneficiados-convocatoria",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-14T12:04:12+00:00"
+        },
         {
             "id": "2026-12-13-china-expedicion-antartica-43-dos-rompehielos-2000-toneladas-zhongshan",
             "estado": "publicada",
