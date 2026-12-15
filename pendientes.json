@@ -1,5 +1,18 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-11-27-moeve-primer-e-saf-hidrogeno-verde-vuelo-comercial-madrid-lisboa",
+      "titulo": "Moeve suministra el primer e-SAF hecho con hidrógeno verde para un vuelo comercial Madrid-Lisboa",
+      "resumen": "Un Airbus A350 de World2Fly voló el 23 de noviembre entre Madrid y Lisboa con 270 pasajeros y una mezcla de 6% de combustible renovable: 1,2% de e-SAF, producido en Alcalá de Henares a partir de hidrógeno verde y CO2 capturado, y 4,8% de SAF biológico de residuos. La mezcla no requirió cambios en motores ni en el aeropuerto.",
+      "fecha": "2026-11-27",
+      "categoria": "energias",
+      "fuente": "H2 Business News",
+      "url": "https://h2businessnews.com/moeve-suministra-los-primeros-volumenes-de-e-saf-producido-con-hidrogeno-verde-en-un-vuelo-comercial/",
+      "alcance": "mundo",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-13-reino-unido-represalias-argentina-sanciones-sea-lion",
