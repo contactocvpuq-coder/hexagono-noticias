@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-13-reino-unido-represalias-argentina-sanciones-sea-lion",
-            "titulo": "Reino Unido prepara medidas para proteger a empresas del proyecto petrolero Sea Lion ante sanciones argentinas",
-            "resumen": "Londres evalúa prohibir que firmas británicas acaten las sanciones de Argentina contra Sea Lion, permitir demandas y embargar activos argentinos, bajo su ley de protección de intereses comerciales; podrían regir en dos o tres meses. Se mantiene que la perforación no partirá antes del 21 de marzo de 2027 ni la extracción antes de marzo de 2028.",
-            "fecha": "2026-12-13",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "MercoPress",
-            "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions",
             "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Falkland / Malvinas"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-15T11:26:19+00:00"
+        },
         {
             "id": "2026-12-14-core-helipuertos-yendegaia-porvenir-vivienda-punta-arenas",
             "estado": "publicada",
