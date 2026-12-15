@@ -1,5 +1,29 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-14-core-helipuertos-yendegaia-porvenir-vivienda-punta-arenas",
+      "titulo": "CORE de Magallanes aprueba helipuertos en Yendegaia y Porvenir y más fondos para vivienda en Punta Arenas",
+      "resumen": "El Consejo Regional, reunido en Río Verde, aprobó un punto de posada de helicópteros en Yendegaia por unos $905 millones y otro en Porvenir, junto al hospital comunitario, por unos $800 millones. También aprobó 4.500 UF adicionales para el condominio Los Flamencos 2 y el traspaso de un terreno en Leñadura para gestión de residuos.",
+      "fecha": "2026-12-14",
+      "categoria": "industria",
+      "fuente": "ITV Patagonia",
+      "url": "https://www.itvpatagonia.com/noticias/regional/14-12-2026/core-aprueba-proyectos-de-infraestructura-y-vivienda-para-punta-arenas-porvenir-y-yendegaia/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-13-reino-unido-represalias-argentina-sanciones-sea-lion",
+      "titulo": "Reino Unido prepara medidas para proteger a empresas del proyecto petrolero Sea Lion ante sanciones argentinas",
+      "resumen": "Londres evalúa prohibir que firmas británicas acaten las sanciones de Argentina contra Sea Lion, permitir demandas y embargar activos argentinos, bajo su ley de protección de intereses comerciales; podrían regir en dos o tres meses. Se mantiene que la perforación no partirá antes del 21 de marzo de 2027 ni la extracción antes de marzo de 2028.",
+      "fecha": "2026-12-13",
+      "categoria": "energias",
+      "fuente": "MercoPress",
+      "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Falkland / Malvinas"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-12-subsidio-electrico-magallanes-14000-hogares-sexta-convocatoria",
