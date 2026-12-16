@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-14-ministro-defensa-glaciar-union-campana-antartica-conjunta",
-            "titulo": "Ministro de Defensa visita Glaciar Unión, la estación polar conjunta a 1.129 km del Polo Sur",
-            "resumen": "El ministro Fernando Barros visitó el 12 de diciembre la Estación Polar Científica Conjunta Glaciar Unión, en la XI Campaña Antártica Conjunta, junto al comandante en jefe de la FACh y al director del INACH. La estación, a 79°45' S y unos 3.000 km de Punta Arenas, se abastece con vuelos de la FACh desde Magallanes.",
-            "fecha": "2026-12-14",
-            "categoria": "industria",
-            "fuente": "Infodefensa",
-            "url": "https://www.infodefensa.com/texto-diario/mostrar/6130805/ministro-defensa-chile-destaca-trabajo-conjunto-ffaa-glaciar-union-circulo-polar-antartico",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-11-27-moeve-primer-e-saf-hidrogeno-verde-vuelo-comercial-madrid-lisboa",
             "titulo": "Moeve suministra el primer e-SAF hecho con hidrógeno verde para un vuelo comercial Madrid-Lisboa",
             "resumen": "Un Airbus A350 de World2Fly voló el 23 de noviembre entre Madrid y Lisboa con 270 pasajeros y una mezcla de 6% de combustible renovable: 1,2% de e-SAF, producido en Alcalá de Henares a partir de hidrógeno verde y CO2 capturado, y 4,8% de SAF biológico de residuos. La mezcla no requirió cambios en motores ni en el aeropuerto.",
@@ -25,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-14-ministro-defensa-glaciar-union-campana-antartica-conjunta",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-16T12:27:11+00:00"
+        },
         {
             "id": "2026-12-15-pescadores-fueguinos-atun-pejerrey-aguas-calidas",
             "estado": "descartada",
