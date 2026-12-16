@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-15-pescadores-fueguinos-atun-pejerrey-aguas-calidas",
-            "titulo": "Pescadores de Porvenir alertan que el atún desplaza al pejerrey por aguas más cálidas",
-            "resumen": "Pescadores artesanales de Porvenir reportan que las capturas de pejerrey se desplomaron y que ahora sacan atún, lo que atribuyen al calentamiento del agua y al cambio climático. Piden a Salud y Sernapesca vigilar un posible adelanto de la marea roja; son observaciones de los pescadores, aún sin estudio científico.",
-            "fecha": "2026-12-15",
-            "categoria": "medioambiente",
-            "fuente": "La Prensa Austral",
-            "url": "https://laprensaaustral.cl/2026/12/15/pescadores-fueguinos-advierten-que-el-atun-esta-diezmando-las-especies-nativas-como-el-pejerrey/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-14-ministro-defensa-glaciar-union-campana-antartica-conjunta",
             "titulo": "Ministro de Defensa visita Glaciar Unión, la estación polar conjunta a 1.129 km del Polo Sur",
             "resumen": "El ministro Fernando Barros visitó el 12 de diciembre la Estación Polar Científica Conjunta Glaciar Unión, en la XI Campaña Antártica Conjunta, junto al comandante en jefe de la FACh y al director del INACH. La estación, a 79°45' S y unos 3.000 km de Punta Arenas, se abastece con vuelos de la FACh desde Magallanes.",
@@ -36,6 +25,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-15-pescadores-fueguinos-atun-pejerrey-aguas-calidas",
+            "estado": "descartada",
+            "categoria": "medioambiente",
+            "alcance": "magallanes",
+            "fecha": "2026-12-16T12:27:05+00:00"
+        },
         {
             "id": "2026-12-15-cerro-sombrero-aguas-servidas-diseno-aguas-magallanes",
             "estado": "descartada",
