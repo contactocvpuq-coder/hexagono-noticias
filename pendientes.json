@@ -1,6 +1,51 @@
 {
   "pendientes": [
     {
+      "id": "2026-12-15-cerro-sombrero-aguas-servidas-diseno-aguas-magallanes",
+      "titulo": "Cerro Sombrero avanza al diseño de un nuevo sistema de tratamiento de aguas servidas",
+      "resumen": "El Gobierno Regional, Aguas Nuevas, Aguas Magallanes y la Municipalidad de Primavera firmaron un acta que inicia el diseño del proyecto para mejorar la recolección y el tratamiento de aguas servidas de Cerro Sombrero, en Tierra del Fuego. Aguas Magallanes será la unidad técnica del proyecto en una localidad que llegó a estar en emergencia sanitaria.",
+      "fecha": "2026-12-15",
+      "categoria": "medioambiente",
+      "fuente": "La Prensa Austral",
+      "url": "https://laprensaaustral.cl/2026/12/15/acuerdo-permitira-mejorar-el-tratamiento-de-aguas-servidas-de-cerro-sombrero/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-15-pescadores-fueguinos-atun-pejerrey-aguas-calidas",
+      "titulo": "Pescadores de Porvenir alertan que el atún desplaza al pejerrey por aguas más cálidas",
+      "resumen": "Pescadores artesanales de Porvenir reportan que las capturas de pejerrey se desplomaron y que ahora sacan atún, lo que atribuyen al calentamiento del agua y al cambio climático. Piden a Salud y Sernapesca vigilar un posible adelanto de la marea roja; son observaciones de los pescadores, aún sin estudio científico.",
+      "fecha": "2026-12-15",
+      "categoria": "medioambiente",
+      "fuente": "La Prensa Austral",
+      "url": "https://laprensaaustral.cl/2026/12/15/pescadores-fueguinos-advierten-que-el-atun-esta-diezmando-las-especies-nativas-como-el-pejerrey/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-15-prohibir-datacenters-sube-facturas-emisiones-co2-eeuu",
+      "titulo": "Estudio: prohibir datacenters en un estado puede subir facturas y emisiones en otros",
+      "resumen": "Un estudio en EE.UU. estima que los datacenters emitieron más de 200 millones de toneladas de CO2 en 2025, cerca de un octavo de las emisiones del sector energético. Una prohibición en Virginia habría ahorrado 25 millones de dólares al año a sus hogares, pero subido 80 millones las facturas en otros estados, porque la demanda se traslada a redes más contaminantes.",
+      "fecha": "2026-12-15",
+      "categoria": "energias",
+      "fuente": "Infobae (Europa Press)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/15/las-prohibiciones-de-centros-de-datos-pueden-aumentar-las-facturas-de-electricidad-y-las-emisiones-de-co2/",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-14-ministro-defensa-glaciar-union-campana-antartica-conjunta",
+      "titulo": "Ministro de Defensa visita Glaciar Unión, la estación polar conjunta a 1.129 km del Polo Sur",
+      "resumen": "El ministro Fernando Barros visitó el 12 de diciembre la Estación Polar Científica Conjunta Glaciar Unión, en la XI Campaña Antártica Conjunta, junto al comandante en jefe de la FACh y al director del INACH. La estación, a 79°45' S y unos 3.000 km de Punta Arenas, se abastece con vuelos de la FACh desde Magallanes.",
+      "fecha": "2026-12-14",
+      "categoria": "industria",
+      "fuente": "Infodefensa",
+      "url": "https://www.infodefensa.com/texto-diario/mostrar/6130805/ministro-defensa-chile-destaca-trabajo-conjunto-ffaa-glaciar-union-circulo-polar-antartico",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
       "id": "2026-11-27-moeve-primer-e-saf-hidrogeno-verde-vuelo-comercial-madrid-lisboa",
       "titulo": "Moeve suministra el primer e-SAF hecho con hidrógeno verde para un vuelo comercial Madrid-Lisboa",
       "resumen": "Un Airbus A350 de World2Fly voló el 23 de noviembre entre Madrid y Lisboa con 270 pasajeros y una mezcla de 6% de combustible renovable: 1,2% de e-SAF, producido en Alcalá de Henares a partir de hidrógeno verde y CO2 capturado, y 4,8% de SAF biológico de residuos. La mezcla no requirió cambios en motores ni en el aeropuerto.",
