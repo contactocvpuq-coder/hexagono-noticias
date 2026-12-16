@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-15-cerro-sombrero-aguas-servidas-diseno-aguas-magallanes",
-            "titulo": "Cerro Sombrero avanza al diseño de un nuevo sistema de tratamiento de aguas servidas",
-            "resumen": "El Gobierno Regional, Aguas Nuevas, Aguas Magallanes y la Municipalidad de Primavera firmaron un acta que inicia el diseño del proyecto para mejorar la recolección y el tratamiento de aguas servidas de Cerro Sombrero, en Tierra del Fuego. Aguas Magallanes será la unidad técnica del proyecto en una localidad que llegó a estar en emergencia sanitaria.",
-            "fecha": "2026-12-15",
-            "categoria": "medioambiente",
-            "fuente": "La Prensa Austral",
-            "url": "https://laprensaaustral.cl/2026/12/15/acuerdo-permitira-mejorar-el-tratamiento-de-aguas-servidas-de-cerro-sombrero/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-15-pescadores-fueguinos-atun-pejerrey-aguas-calidas",
             "titulo": "Pescadores de Porvenir alertan que el atún desplaza al pejerrey por aguas más cálidas",
             "resumen": "Pescadores artesanales de Porvenir reportan que las capturas de pejerrey se desplomaron y que ahora sacan atún, lo que atribuyen al calentamiento del agua y al cambio climático. Piden a Salud y Sernapesca vigilar un posible adelanto de la marea roja; son observaciones de los pescadores, aún sin estudio científico.",
@@ -47,6 +36,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-15-cerro-sombrero-aguas-servidas-diseno-aguas-magallanes",
+            "estado": "descartada",
+            "categoria": "medioambiente",
+            "alcance": "magallanes",
+            "fecha": "2026-12-16T12:26:59+00:00"
+        },
         {
             "id": "2026-12-15-prohibir-datacenters-sube-facturas-emisiones-co2-eeuu",
             "estado": "publicada",
