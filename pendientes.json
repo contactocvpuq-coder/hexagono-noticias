@@ -1,18 +1,5 @@
 {
-  "pendientes": [
-    {
-      "id": "2026-12-15-parlamento-europeo-coches-combustion-despues-2035",
-      "titulo": "El Parlamento Europeo abre la puerta a vender autos a gasolina y diésel después de 2035",
-      "resumen": "El Parlamento Europeo votó (363 a favor, 189 en contra) rebajar la meta de 2035 de 100% a 87,5% menos CO2 en autos nuevos, más 7,5 puntos compensables con acero verde europeo. Crea una categoría para autos que solo usen combustibles sintéticos o biocombustibles. Aún debe negociarlo con el Consejo de la UE.",
-      "fecha": "2026-12-15",
-      "categoria": "energias",
-      "fuente": "Autobild",
-      "url": "https://www.autobild.es/motor/europa-acepta-seguir-vendiendo-coches-gasolina-diesel-despues-2035-las-grandes-firmas-ven-caer-su-cotizacion-tras-cambio-idea_7074208_0.html",
-      "alcance": "mundo",
-      "traducida": false,
-      "sugeridaPor": "Carlos"
-    }
-  ],
+  "pendientes": [],
   "decisiones": [
     {
       "id": "2026-11-27-moeve-primer-e-saf-hidrogeno-verde-vuelo-comercial-madrid-lisboa",
