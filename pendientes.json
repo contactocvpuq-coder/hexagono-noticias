@@ -1,5 +1,18 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2025-12-19-hif-uruguay-paysandu-e-combustibles-acuerdo-gobierno",
+      "titulo": "HIF y el gobierno de Uruguay firman acuerdo para acelerar su planta de e-combustibles en Paysandú",
+      "resumen": "HIF Global y el gobierno uruguayo firmaron un memorando que fija los hitos previos a la decisión de inversión del proyecto en Paysandú: más de US$5.300 millones para producir hasta 880.000 toneladas al año de e-metanol y luego e-gasolina, con hidrógeno verde y CO2 reciclado. Las exportaciones a Europa y Asia se proyectan desde 2029.",
+      "fecha": "2025-12-19",
+      "categoria": "energias",
+      "fuente": "HIF Global",
+      "url": "https://hifglobal.com/media/news-description/2025/12/19/hif-global-and-government-of-uruguay-sign-agreement-to-accelerate-e-fuels-project-in-paysandú",
+      "alcance": "mundo",
+      "traducida": true,
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-11-27-moeve-primer-e-saf-hidrogeno-verde-vuelo-comercial-madrid-lisboa",
