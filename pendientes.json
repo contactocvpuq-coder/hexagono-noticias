@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-17-virya-energy-entra-capital-lhyfe-hidrogeno-verde-europa",
-            "titulo": "Virya Energy entra en Lhyfe para impulsar el hidrógeno verde a granel en Europa",
-            "resumen": "La belga Virya Energy toma un 5,4% de la productora francesa Lhyfe con una ampliación de capital de 15 millones de euros. Juntas suman 61 MW instalados y buscan abastecer de hidrógeno renovable a Alemania, Países Bajos, Bélgica y Francia, impulsadas por la directiva europea RED III.",
-            "fecha": "2026-12-17",
-            "categoria": "energias",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/la-belga-virya-energy-entra-en-el-capital-de-lhyfe-para-impulsar-el-mercado-europeo-de-hidrogeno-verde/",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-12-15-consejo-politica-antartica-prioriza-renovacion-base-escudero",
             "titulo": "Consejo de Política Antártica prioriza la renovación de la Base Escudero",
             "resumen": "En su sesión 59, presidida por el canciller y con el gobernador Jorge Flies, el Consejo de Política Antártica priorizó renovar la Base Profesor Julio Escudero, incluida en el Plan de Zonas Extremas 2025-2035. También revisó el Plan Estratégico Antártico 2026-2030 y pidió planificar infraestructura, conectividad y búsqueda y rescate.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-17-virya-energy-entra-capital-lhyfe-hidrogeno-verde-europa",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-18T11:00:46+00:00"
+        },
         {
             "id": "2026-12-17-conflicto-puerto-ushuaia-navieras-evaluan-cruceros-punta-arenas",
             "estado": "publicada",
