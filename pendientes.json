@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-15-consejo-politica-antartica-prioriza-renovacion-base-escudero",
-            "titulo": "Consejo de Política Antártica prioriza la renovación de la Base Escudero",
-            "resumen": "En su sesión 59, presidida por el canciller y con el gobernador Jorge Flies, el Consejo de Política Antártica priorizó renovar la Base Profesor Julio Escudero, incluida en el Plan de Zonas Extremas 2025-2035. También revisó el Plan Estratégico Antártico 2026-2030 y pidió planificar infraestructura, conectividad y búsqueda y rescate.",
-            "fecha": "2026-12-15",
+            "estado": "publicada",
             "categoria": "industria",
-            "fuente": "INACH",
-            "url": "https://www.inach.cl/consejo-de-politica-antartica-prioriza-renovacion-de-base-escudero-y-fortalecimiento-de-la-ciencia-polar-chilena/",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-18T11:01:00+00:00"
+        },
         {
             "id": "2026-12-17-virya-energy-entra-capital-lhyfe-hidrogeno-verde-europa",
             "estado": "publicada",
