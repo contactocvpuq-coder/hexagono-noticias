@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-17-chile-bolivia-hoja-de-ruta-interconexion-electrica",
-            "titulo": "Chile y Bolivia firman hoja de ruta 2026-2028 hacia una interconexión eléctrica",
-            "resumen": "Los ministros de Energía de Chile y Bolivia firmaron en Santa Cruz una hoja de ruta para una futura interconexión eléctrica, con apoyo del BID y la CAF. Prevé estudios de ingeniería y factibilidad en unos siete meses, definir los primeros trazados en 2027 y, si hay acuerdo, negociar un tratado bilateral.",
-            "fecha": "2026-12-17",
-            "categoria": "energias",
-            "fuente": "Diario Financiero",
-            "url": "https://www.df.cl/empresas/energia/chile-y-bolivia-firman-hoja-de-ruta-para-impulsar-una-futura-interconexion",
-            "alcance": "chile",
-            "traducida": false
-        },
-        {
             "id": "2026-12-17-inach-liquenes-antarticos-antioxidantes-inhibidores-enzimaticos",
             "titulo": "Líquenes antárticos muestran compuestos antioxidantes con potencial para la salud humana",
             "resumen": "Tres estudios liderados por la Universidad Austral de Chile analizaron líquenes antárticos e identificaron hasta 21 compuestos por especie con efectos antioxidantes e inhibidores de enzimas ligadas a diabetes, obesidad e inflamación. Son resultados de laboratorio y simulación, sin ensayos clínicos todavía.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-17-chile-bolivia-hoja-de-ruta-interconexion-electrica",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "chile",
+            "fecha": "2026-12-19T11:55:54+00:00"
+        },
         {
             "id": "2026-12-17-argentina-diputados-aprueba-ley-malvinas-sanciones-empresas",
             "estado": "publicada",
