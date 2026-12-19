@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-17-argentina-diputados-aprueba-ley-malvinas-sanciones-empresas",
-            "titulo": "Diputados de Argentina aprueba la Ley Malvinas, que endurece sanciones a empresas en Falkland/Malvinas",
-            "resumen": "La Cámara de Diputados argentina dio media sanción a la Ley Malvinas, que aumenta las penas por explotar recursos de las islas sin autorización argentina y alcanza a proveedores y operadores logísticos, incluida la pesca. El proyecto pasa al Senado, en un momento clave para el proyecto petrolero Sea Lion y la ruta marítima desde Punta Arenas.",
-            "fecha": "2026-12-17",
-            "categoria": "energias",
-            "fuente": "MercoPress",
-            "url": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources",
-            "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Falkland / Malvinas"
-        },
-        {
             "id": "2026-12-17-chile-bolivia-hoja-de-ruta-interconexion-electrica",
             "titulo": "Chile y Bolivia firman hoja de ruta 2026-2028 hacia una interconexión eléctrica",
             "resumen": "Los ministros de Energía de Chile y Bolivia firmaron en Santa Cruz una hoja de ruta para una futura interconexión eléctrica, con apoyo del BID y la CAF. Prevé estudios de ingeniería y factibilidad en unos siete meses, definir los primeros trazados en 2027 y, si hay acuerdo, negociar un tratado bilateral.",
@@ -36,6 +24,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-17-argentina-diputados-aprueba-ley-malvinas-sanciones-empresas",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-19T11:55:43+00:00"
+        },
         {
             "id": "2026-12-18-danstar-sin-certificados-internacionales-posterga-zarpe-enero",
             "estado": "publicada",
