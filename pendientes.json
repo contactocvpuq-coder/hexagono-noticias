@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-17-inach-liquenes-antarticos-antioxidantes-inhibidores-enzimaticos",
-            "titulo": "Líquenes antárticos muestran compuestos antioxidantes con potencial para la salud humana",
-            "resumen": "Tres estudios liderados por la Universidad Austral de Chile analizaron líquenes antárticos e identificaron hasta 21 compuestos por especie con efectos antioxidantes e inhibidores de enzimas ligadas a diabetes, obesidad e inflamación. Son resultados de laboratorio y simulación, sin ensayos clínicos todavía.",
-            "fecha": "2026-12-17",
+            "estado": "publicada",
             "categoria": "innovacion",
-            "fuente": "INACH",
-            "url": "https://www.inach.cl/liquenes-antarticos-buenos-inhibidores-enzimaticos-y-antioxidantes-con-potenciales-efectos-beneficiosos-para-la-salud-humana/",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-19T11:56:02+00:00"
+        },
         {
             "id": "2026-12-17-chile-bolivia-hoja-de-ruta-interconexion-electrica",
             "estado": "publicada",
