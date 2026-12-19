@@ -1,5 +1,18 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-18-subtel-hoja-de-ruta-cable-antartico-2027-gobernanza-financiamiento",
+      "titulo": "Subtel presenta en Punta Arenas la hoja de ruta del cable a la Antártica: 2027 para definir gobernanza y financiamiento",
+      "resumen": "En el seminario \"Chile Hub Digital en América Latina\", Kareen Schramm (Subtel) explicó que durante 2027 se definirán el modelo de gobernanza, el financiamiento y el liderazgo del cable de fibra óptica hacia la Antártica. Chile probablemente no podrá hacerlo solo: propone liderar un núcleo de pocos países y ya conversa con Brasil y Corea. El proyecto debe pasar por el Tratado Antártico y evaluación ambiental.",
+      "fecha": "2026-12-18",
+      "categoria": "digital",
+      "fuente": "Radio Polar",
+      "url": "https://www.radiopolar.com/magallanes-analiza-proyeccion-hub-digital-america-latina-cable-antartico",
+      "alcance": "magallanes",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-17-inach-liquenes-antarticos-antioxidantes-inhibidores-enzimaticos",
