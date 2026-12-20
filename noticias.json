@@ -35,6 +35,17 @@
         "seguimiento": "Falkland / Malvinas"
     },
     {
+        "id": "2026-12-18-barcelona-suspende-un-ano-licencias-centros-de-datos",
+        "titulo": "Barcelona suspende por un año las licencias para nuevos centros de datos",
+        "resumen": "Barcelona congeló hasta por un año las nuevas licencias de centros de datos mientras elabora un plan especial que ordene su ubicación; la medida ya rige tras publicarse en el boletín provincial, con excepciones como el entorno del Barcelona Supercomputing Center. La patronal SpainDC advierte del impacto en la inversión.",
+        "fecha": "2026-12-18",
+        "categoria": "digital",
+        "fuente": "El Periódico de la Energía",
+        "url": "https://elperiodicodelaenergia.com/barcelona-suspende-durante-un-ano-las-licencias-para-nuevos-centros-de-datos",
+        "traducida": false,
+        "alcance": "mundo"
+    },
+    {
         "id": "2026-12-17-virya-energy-entra-capital-lhyfe-hidrogeno-verde-europa",
         "titulo": "Virya Energy entra en Lhyfe para impulsar el hidrógeno verde a granel en Europa",
         "resumen": "La belga Virya Energy toma un 5,4% de la productora francesa Lhyfe con una ampliación de capital de 15 millones de euros. Juntas suman 61 MW instalados y buscan abastecer de hidrógeno renovable a Alemania, Países Bajos, Bélgica y Francia, impulsadas por la directiva europea RED III.",
