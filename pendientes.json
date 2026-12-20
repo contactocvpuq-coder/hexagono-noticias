@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-18-barcelona-suspende-un-ano-licencias-centros-de-datos",
-            "titulo": "Barcelona suspende por un año las licencias para nuevos centros de datos",
-            "resumen": "Barcelona congeló hasta por un año las nuevas licencias de centros de datos mientras elabora un plan especial que ordene su ubicación; la medida ya rige tras publicarse en el boletín provincial, con excepciones como el entorno del Barcelona Supercomputing Center. La patronal SpainDC advierte del impacto en la inversión.",
-            "fecha": "2026-12-18",
-            "categoria": "digital",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/barcelona-suspende-durante-un-ano-las-licencias-para-nuevos-centros-de-datos",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-12-18-subtel-hoja-de-ruta-cable-antartico-2027-gobernanza-financiamiento",
             "titulo": "Subtel presenta en Punta Arenas la hoja de ruta del cable a la Antártica: 2027 para definir gobernanza y financiamiento",
             "resumen": "En el seminario \"Chile Hub Digital en América Latina\", Kareen Schramm (Subtel) explicó que durante 2027 se definirán el modelo de gobernanza, el financiamiento y el liderazgo del cable de fibra óptica hacia la Antártica. Chile probablemente no podrá hacerlo solo: propone liderar un núcleo de pocos países y ya conversa con Brasil y Corea. El proyecto debe pasar por el Tratado Antártico y evaluación ambiental.",
@@ -26,6 +15,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-18-barcelona-suspende-un-ano-licencias-centros-de-datos",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "mundo",
+            "fecha": "2026-12-20T13:02:02+00:00"
+        },
         {
             "id": "2026-12-19-eip-130-centrales-gas-centros-datos-eeuu-191-gw",
             "estado": "publicada",
