@@ -1,6 +1,40 @@
 {
   "pendientes": [
     {
+      "id": "2026-12-19-autoridad-maritima-falkland-danstar-chile-no-necesita-permiso",
+      "titulo": "Autoridad Marítima de Falkland/Malvinas: el Danstar desde Punta Arenas es \"absolutamente bienvenido\"",
+      "resumen": "Chris Moorey, jefe de la Autoridad Marítima de las Falkland/Malvinas, dijo que Argentina no tiene base legal para restringir barcos que visiten sus puertos y que Chile no necesita permiso para llegar. Stanley ofrece un muelle flotante de 200 m, que será reemplazado por un nuevo puerto en 2028, para el carguero que proyecta viajes mensuales desde Punta Arenas.",
+      "fecha": "2026-12-19",
+      "categoria": "industria",
+      "fuente": "ZonaZero",
+      "url": "https://zonazero.cl/2026/12/jefe-de-la-autoridad-maritima-de-las-falklandmalvinas-por-el-danstar-chile-no-necesita-permiso-de-nadie-para-llegar-a-las-islas/",
+      "alcance": "magallanes",
+      "traducida": false,
+      "seguimiento": "Falkland / Malvinas"
+    },
+    {
+      "id": "2026-12-19-eip-130-centrales-gas-centros-datos-eeuu-191-gw",
+      "titulo": "EE. UU.: 130 centrales de gas para centros de datos sumarían 191 GW y emisiones como las de Canadá",
+      "resumen": "El Environmental Integrity Project identificó 130 proyectos de centrales a gas para alimentar centros de datos en EE. UU., con 191 GW, un 76% más que en abril; cuatro de cada diez están en Texas. A plena capacidad emitirían al año lo mismo que Canadá en 2024, aunque BloombergNEF estima cerca de la mitad.",
+      "fecha": "2026-12-19",
+      "categoria": "energias",
+      "fuente": "Moncloa.com",
+      "url": "https://www.moncloa.com/2026/12/19/centrales-gas-centros-datos-3489717",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-18-barcelona-suspende-un-ano-licencias-centros-de-datos",
+      "titulo": "Barcelona suspende por un año las licencias para nuevos centros de datos",
+      "resumen": "Barcelona congeló hasta por un año las nuevas licencias de centros de datos mientras elabora un plan especial que ordene su ubicación; la medida ya rige tras publicarse en el boletín provincial, con excepciones como el entorno del Barcelona Supercomputing Center. La patronal SpainDC advierte del impacto en la inversión.",
+      "fecha": "2026-12-18",
+      "categoria": "digital",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/barcelona-suspende-durante-un-ano-las-licencias-para-nuevos-centros-de-datos",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
       "id": "2026-12-18-subtel-hoja-de-ruta-cable-antartico-2027-gobernanza-financiamiento",
       "titulo": "Subtel presenta en Punta Arenas la hoja de ruta del cable a la Antártica: 2027 para definir gobernanza y financiamiento",
       "resumen": "En el seminario \"Chile Hub Digital en América Latina\", Kareen Schramm (Subtel) explicó que durante 2027 se definirán el modelo de gobernanza, el financiamiento y el liderazgo del cable de fibra óptica hacia la Antártica. Chile probablemente no podrá hacerlo solo: propone liderar un núcleo de pocos países y ya conversa con Brasil y Corea. El proyecto debe pasar por el Tratado Antártico y evaluación ambiental.",
