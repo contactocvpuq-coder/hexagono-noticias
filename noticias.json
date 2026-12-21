@@ -58,6 +58,17 @@
         "seguimiento": "Falkland / Malvinas"
     },
     {
+        "id": "2026-12-18-peru-lurin-centros-datos-valle-sin-agua",
+        "titulo": "Centros de datos se expanden en el valle de Lurín (Perú), donde los vecinos pasan 10 horas al día sin agua",
+        "resumen": "Los centros de datos de GTD y Datrix operan en el parque Macrópolis, al sur de Lima, autorizado a extraer más de 1 millón de m³ de agua al año, mientras los vecinos de Lurín promedian 10 horas diarias sin suministro. GTD planea llevar su sede a 20 MW y la Defensoría advierte que no existen límites obligatorios de agua ni energía para el sector.",
+        "fecha": "2026-12-18",
+        "categoria": "digital",
+        "fuente": "La República (Mongabay Latam)",
+        "url": "https://larepublica.pe/mundo/2026/12/18/la-ia-avanza-en-america-latina-pero-sus-centros-de-datos-se-expanden-en-un-valle-peruano-que-se-queda-sin-agua-1569438",
+        "traducida": false,
+        "alcance": "mundo"
+    },
+    {
         "id": "2026-12-18-barcelona-suspende-un-ano-licencias-centros-de-datos",
         "titulo": "Barcelona suspende por un año las licencias para nuevos centros de datos",
         "resumen": "Barcelona congeló hasta por un año las nuevas licencias de centros de datos mientras elabora un plan especial que ordene su ubicación; la medida ya rige tras publicarse en el boletín provincial, con excepciones como el entorno del Barcelona Supercomputing Center. La patronal SpainDC advierte del impacto en la inversión.",
