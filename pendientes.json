@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-18-espana-95-subestaciones-saturadas-menos-5-mw",
-            "titulo": "Red eléctrica española cierra 2026 saturada: el 95% de las subestaciones tiene menos de 5 MW disponibles",
-            "resumen": "Según el mapa del Foro Industria y Energía, 5.835 de 6.134 subestaciones de España (95,1%) tienen menos de 5 MW libres para nuevos proyectos y el 86,9% está totalmente saturado, el nivel más alto desde octubre de 2025. La industria advierte que la falta de capacidad de red amenaza su electrificación.",
-            "fecha": "2026-12-18",
-            "categoria": "energias",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/la-red-electrica-cierra-2026-con-record-de-saturacion-el-95-de-las-subestaciones-no-llega-a-5-mw-disponibles/",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-12-18-peru-lurin-centros-datos-valle-sin-agua",
             "titulo": "Centros de datos se expanden en el valle de Lurín (Perú), donde los vecinos pasan 10 horas al día sin agua",
             "resumen": "Los centros de datos de GTD y Datrix operan en el parque Macrópolis, al sur de Lima, autorizado a extraer más de 1 millón de m³ de agua al año, mientras los vecinos de Lurín promedian 10 horas diarias sin suministro. GTD planea llevar su sede a 20 MW y la Defensoría advierte que no existen límites obligatorios de agua ni energía para el sector.",
@@ -35,6 +24,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-18-espana-95-subestaciones-saturadas-menos-5-mw",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-21T11:01:06+00:00"
+        },
         {
             "id": "2026-12-18-australia-1050-millones-combustibles-limpios-saf-diesel-renovable",
             "estado": "publicada",
