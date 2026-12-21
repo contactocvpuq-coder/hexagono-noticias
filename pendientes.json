@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-18-reino-unido-aparca-objetivo-95-electricidad-limpia-2030",
-            "titulo": "Reino Unido aparca su meta de 95% de electricidad limpia para 2030 y prioriza bajar las cuentas",
-            "resumen": "El Gobierno británico dejó fuera de su plan a diez años la meta de 95% de electricidad limpia en 2030, según el Financial Times. Hoy el 63% de la electricidad del país no es fósil y una consultora estima que a lo sumo llegará a 83% en 2030; en octubre se aprobó además el yacimiento de gas Jackdaw en el mar del Norte.",
-            "fecha": "2026-12-18",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/el-reino-unido-aparca-su-objetivo-de-un-95-de-electricidad-limpia-para-2030/",
             "alcance": "mundo",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-21T11:01:30+00:00"
+        },
         {
             "id": "2026-12-18-peru-lurin-centros-datos-valle-sin-agua",
             "estado": "publicada",
