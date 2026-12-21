@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-18-peru-lurin-centros-datos-valle-sin-agua",
-            "titulo": "Centros de datos se expanden en el valle de Lurín (Perú), donde los vecinos pasan 10 horas al día sin agua",
-            "resumen": "Los centros de datos de GTD y Datrix operan en el parque Macrópolis, al sur de Lima, autorizado a extraer más de 1 millón de m³ de agua al año, mientras los vecinos de Lurín promedian 10 horas diarias sin suministro. GTD planea llevar su sede a 20 MW y la Defensoría advierte que no existen límites obligatorios de agua ni energía para el sector.",
-            "fecha": "2026-12-18",
-            "categoria": "digital",
-            "fuente": "La República (Mongabay Latam)",
-            "url": "https://larepublica.pe/mundo/2026/12/18/la-ia-avanza-en-america-latina-pero-sus-centros-de-datos-se-expanden-en-un-valle-peruano-que-se-queda-sin-agua-1569438",
-            "alcance": "mundo",
-            "traducida": false
-        },
-        {
             "id": "2026-12-18-reino-unido-aparca-objetivo-95-electricidad-limpia-2030",
             "titulo": "Reino Unido aparca su meta de 95% de electricidad limpia para 2030 y prioriza bajar las cuentas",
             "resumen": "El Gobierno británico dejó fuera de su plan a diez años la meta de 95% de electricidad limpia en 2030, según el Financial Times. Hoy el 63% de la electricidad del país no es fósil y una consultora estima que a lo sumo llegará a 83% en 2030; en octubre se aprobó además el yacimiento de gas Jackdaw en el mar del Norte.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-18-peru-lurin-centros-datos-valle-sin-agua",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "mundo",
+            "fecha": "2026-12-21T11:01:22+00:00"
+        },
         {
             "id": "2026-12-18-espana-95-subestaciones-saturadas-menos-5-mw",
             "estado": "publicada",
