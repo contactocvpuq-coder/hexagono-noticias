@@ -2354,6 +2354,17 @@
         "alcance": "magallanes"
     },
     {
+        "id": "2026-11-01-baterias-hierro-aire-ore-energy-100-horas-almacenamiento",
+        "titulo": "Baterías de hierro-aire: Ore Energy prueba almacenamiento de hasta 100 horas en Europa",
+        "resumen": "La startup neerlandesa Ore Energy, nacida en la TU Delft, completó con EDF en Francia un piloto de baterías de hierro, agua y aire que guardan energía hasta 100 horas, mucho más que las de litio. Prepara con Budget Thuis un sistema de hasta 1 GWh en Países Bajos, con una primera fase de 400 MWh para 2028. Aún falta demostrarlas a escala comercial.",
+        "fecha": "2026-11-01",
+        "categoria": "energias",
+        "fuente": "REDIMIN (también Híbridos y Eléctricos y Gizmodo; tema de un reportaje de DW)",
+        "url": "https://www.redimin.cl/europa-prueba-baterias-de-hierro-y-aire-capaces-de-almacenar-electricidad-durante-100-horas-y-reducir-la-dependencia-del-litio",
+        "traducida": false,
+        "alcance": "mundo"
+    },
+    {
         "id": "2026-11-01-sargento-aldea-carga-muelle-antartico",
         "titulo": "Armada moverá más de 11.000 toneladas para construir nuevo muelle en Bahía Fildes",
         "resumen": "El buque multipropósito Sargento Aldea y tres remolcadores harán 19 viajes en la 63ª Expedición Científica Antártica, casi el doble de carga que la temporada anterior. Los materiales son para el nuevo muelle de isla Rey Jorge, fase II de la Operación Base Soberanía, con faenas de noviembre a marzo de 2027.",
