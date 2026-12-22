@@ -1,5 +1,17 @@
 [
     {
+        "id": "2026-12-21-gigantes-ia-buscan-expertos-energia-centros-de-datos",
+        "titulo": "Nvidia, OpenAI, Anthropic y Google compiten por expertos en energía para sus centros de datos",
+        "resumen": "Las grandes empresas de IA, entre ellas Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon y Microsoft, abrieron puestos para especialistas en energía que consigan electricidad para sus centros de datos. Según Bloomberg, algunos sueldos llegan a US$485.000 al año, y la falta de suministro eléctrico ya es un límite para crecer.",
+        "fecha": "2026-12-21",
+        "categoria": "digital",
+        "fuente": "Bloomberg Línea (Bloomberg)",
+        "url": "https://www.bloomberglinea.com/2026/12/21/gigantes-de-la-ia-aceleran-la-busqueda-de-expertos-en-energia-para-abastecer-sus-centros-de-datos/",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-21-coquimbo-aprueba-bess-los-nisniles-90-mw-360-mwh-ovalle",
         "titulo": "Coquimbo aprueba el BESS Los Ñisñiles: 90 MW y 360 MWh de baterías en Ovalle",
         "resumen": "La Comisión de Evaluación Ambiental de Coquimbo aprobó la declaración del sistema de almacenamiento Los Ñisñiles en Ovalle: 90 MW y 360 MWh, con una inversión de US$64 millones, una subestación de 110 kV y una línea de 1,6 km. La región suma nueve proyectos de energía aprobados este año, por 447 MW y US$698 millones.",
