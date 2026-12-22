@@ -1,5 +1,19 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-21-nextera-anderson-energy-center-texas-5-2-gw-gas-data-centers",
+      "titulo": "NextEra tramita en Texas una central a gas de 5,2 GW pensada para abastecer data centers",
+      "resumen": "El Anderson Energy Center de NextEra, en el condado de Anderson (Texas), sumaría hasta 5,2 GW a gas en cinco fases, con baterías y una línea de transmisión, por unos US$16.000 millones financiados en parte con el acuerdo de inversión Japón-EE.UU. Ya tramita sus permisos ambientales. Un data center a hiperescala vecino podría usar la energía antes de que la central se conecte a ERCOT, aunque aún no hay cliente.",
+      "fecha": "2026-12-21",
+      "categoria": "energias",
+      "fuente": "Texas Construction Hub (también Utility Dive y DatacenterDynamics)",
+      "url": "https://www.texasconstructionhub.com/project-insights/anderson-energy-center",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones",
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-11-01-baterias-hierro-aire-ore-energy-100-horas-almacenamiento",
