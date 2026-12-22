@@ -12,6 +12,18 @@
         "seguimiento": "Datacenters y emisiones"
     },
     {
+        "id": "2026-12-21-magallanes-data-centers-energia-eolica-cable-antartico-seminario",
+        "titulo": "Energía eólica y cable antártico vuelven a poner a Magallanes en el mapa de los data centers",
+        "resumen": "En el seminario Chile Hub Digital, realizado en Punta Arenas, Chile Telcos, el gobernador Jorge Flies, el alcalde Claudio Radonich y Subtel plantearon exportar la energía eólica de Magallanes como cómputo en data centers, en lugar de como hidrógeno verde, apoyados en el futuro cable antártico. Chile Telcos pidió al menos otro cable submarino y reconoció que por ahora todo es teórico.",
+        "fecha": "2026-12-21",
+        "categoria": "digital",
+        "fuente": "La Prensa Austral (dichos en el seminario Chile Hub Digital)",
+        "url": "https://laprensaaustral.cl/2026/12/21/energia-eolica-y-cable-antartico-vuelven-a-posicionar-a-magallanes-como-destino-para-data-centers/",
+        "traducida": false,
+        "alcance": "magallanes",
+        "seguimiento": "Cable antártico"
+    },
+    {
         "id": "2026-12-21-coquimbo-aprueba-bess-los-nisniles-90-mw-360-mwh-ovalle",
         "titulo": "Coquimbo aprueba el BESS Los Ñisñiles: 90 MW y 360 MWh de baterías en Ovalle",
         "resumen": "La Comisión de Evaluación Ambiental de Coquimbo aprobó la declaración del sistema de almacenamiento Los Ñisñiles en Ovalle: 90 MW y 360 MWh, con una inversión de US$64 millones, una subestación de 110 kV y una línea de 1,6 km. La región suma nueve proyectos de energía aprobados este año, por 447 MW y US$698 millones.",
