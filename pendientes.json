@@ -1,31 +1,5 @@
 {
-  "pendientes": [
-    {
-      "id": "2026-12-22-plug-power-15-mw-electrolizadores-trafford-green-hydrogen-reino-unido",
-      "titulo": "Plug Power suministrará 15 MW de electrolizadores para el proyecto Trafford Green Hydrogen en Reino Unido",
-      "resumen": "Plug Power anunció un acuerdo para entregar 15 MW de electrolizadores PEM a la primera fase del proyecto Trafford Green Hydrogen (Greater Manchester), que llegó a decisión final de inversión y podrá crecer hasta 200 MW. El hidrógeno abastecerá el horno de ladrillos a hidrógeno de Wienerberger en Denton. Son cifras de la empresa; el proyecto cuenta con apoyo de la ronda HAR1 del Gobierno británico.",
-      "fecha": "2026-12-22",
-      "categoria": "energias",
-      "fuente": "Plug Power (comunicado; contexto en Power Technology y Wienerberger UK)",
-      "url": "https://www.ir.plugpower.com/press-releases/news-details/2026/Plug-Power-Secures-15-MW-Electrolyzer-Agreement-for-First-Phase-of-Carlton-Powers-200-MW-Trafford-Green-Hydrogen-Project/default.aspx",
-      "alcance": "mundo",
-      "traducida": true,
-      "sugeridaPor": "Carlos"
-    },
-    {
-      "id": "2026-12-21-nextera-anderson-energy-center-texas-5-2-gw-gas-data-centers",
-      "titulo": "NextEra tramita en Texas una central a gas de 5,2 GW pensada para abastecer data centers",
-      "resumen": "El Anderson Energy Center de NextEra, en el condado de Anderson (Texas), sumaría hasta 5,2 GW a gas en cinco fases, con baterías y una línea de transmisión, por unos US$16.000 millones financiados en parte con el acuerdo de inversión Japón-EE.UU. Ya tramita sus permisos ambientales. Un data center a hiperescala vecino podría usar la energía antes de que la central se conecte a ERCOT, aunque aún no hay cliente.",
-      "fecha": "2026-12-21",
-      "categoria": "energias",
-      "fuente": "Texas Construction Hub (también Utility Dive y DatacenterDynamics)",
-      "url": "https://www.texasconstructionhub.com/project-insights/anderson-energy-center",
-      "alcance": "mundo",
-      "traducida": true,
-      "seguimiento": "Datacenters y emisiones",
-      "sugeridaPor": "Carlos"
-    }
-  ],
+  "pendientes": [],
   "decisiones": [
     {
       "id": "2026-11-01-baterias-hierro-aire-ore-energy-100-horas-almacenamiento",
