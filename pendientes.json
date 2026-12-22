@@ -1,19 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-21-magallanes-data-centers-energia-eolica-cable-antartico-seminario",
-            "titulo": "Energía eólica y cable antártico vuelven a poner a Magallanes en el mapa de los data centers",
-            "resumen": "En el seminario Chile Hub Digital, realizado en Punta Arenas, Chile Telcos, el gobernador Jorge Flies, el alcalde Claudio Radonich y Subtel plantearon exportar la energía eólica de Magallanes como cómputo en data centers, en lugar de como hidrógeno verde, apoyados en el futuro cable antártico. Chile Telcos pidió al menos otro cable submarino y reconoció que por ahora todo es teórico.",
-            "fecha": "2026-12-21",
-            "categoria": "digital",
-            "fuente": "La Prensa Austral (dichos en el seminario Chile Hub Digital)",
-            "url": "https://laprensaaustral.cl/2026/12/21/energia-eolica-y-cable-antartico-vuelven-a-posicionar-a-magallanes-como-destino-para-data-centers/",
-            "alcance": "magallanes",
-            "traducida": false,
-            "seguimiento": "Cable antártico",
-            "sugeridaPor": "Carlos"
-        },
-        {
             "id": "2026-11-01-baterias-hierro-aire-ore-energy-100-horas-almacenamiento",
             "titulo": "Baterías de hierro-aire: Ore Energy prueba almacenamiento de hasta 100 horas en Europa",
             "resumen": "La startup neerlandesa Ore Energy, nacida en la TU Delft, completó con EDF en Francia un piloto de baterías de hierro, agua y aire que guardan energía hasta 100 horas, mucho más que las de litio. Prepara con Budget Thuis un sistema de hasta 1 GWh en Países Bajos, con una primera fase de 400 MWh para 2028. Aún falta demostrarlas a escala comercial.",
@@ -27,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-21-magallanes-data-centers-energia-eolica-cable-antartico-seminario",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "magallanes",
+            "fecha": "2026-12-22T10:46:08+00:00"
+        },
         {
             "id": "2026-12-21-gigantes-ia-buscan-expertos-energia-centros-de-datos",
             "estado": "publicada",
