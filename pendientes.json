@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-22-permian-petroleras-ofrecen-agua-produccion-data-centers-texas",
-            "titulo": "Petroleras del Pérmico ofrecen sus aguas de producción tratadas a los data centers de Texas",
-            "resumen": "Los productores del Pérmico generan hasta 25 millones de barriles diarios de agua de producción y la capacidad de disposición podría saturarse en 2029. Proponen tratarla para enfriar data centers, como el proyecto Kilby de Chevron (2,67 GW) para Microsoft, aunque la ley de Texas aún no tiene una vía clara para ese uso.",
-            "fecha": "2026-12-22",
-            "categoria": "energias",
-            "fuente": "The Texas Tribune",
-            "url": "https://www.texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water/",
-            "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Datacenters y emisiones"
-        },
-        {
             "id": "2026-12-22-piloto-residuos-magallanes-metanol-biogas-hidrogeno-punta-arenas",
             "titulo": "Proyecto piloto busca convertir residuos orgánicos de Magallanes en metanol con biogás e hidrógeno",
             "resumen": "Un equipo apoyado por el Gobierno Regional y Corfo prepara un piloto en Punta Arenas que convertiría residuos orgánicos en biogás y, con hidrógeno, en metanol, con CO2 para invernaderos y digestato como abono. Según sus impulsores, a escala completa podría producir 60.000 a 70.000 toneladas al año para la logística antártica y naves regionales.",
@@ -25,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-22-permian-petroleras-ofrecen-agua-produccion-data-centers-texas",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-23T11:20:45+00:00"
+        },
         {
             "id": "2026-12-22-inach-primera-mision-glider-autonomo-antartica-236-km",
             "estado": "publicada",
