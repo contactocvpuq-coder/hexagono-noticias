@@ -1,5 +1,53 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-22-fach-cierra-campana-glaciar-union-2026-100-objetivos-cientificos",
+      "titulo": "FACh cierra la Campaña Antártica Glaciar Unión 2026 con el 100% de los objetivos científicos cumplidos",
+      "resumen": "La IV Brigada Aérea cerró en Punta Arenas la XI Campaña Antártica Conjunta en la Estación Glaciar Unión, con 52 personas y todos sus objetivos científicos cumplidos. Los Twin Otter volvieron tras 40 días y cinco vuelos C-130 retiraron 30 toneladas de carga, incluidos residuos. En el Monte Vinson se instalaron tres estaciones meteorológicas.",
+      "fecha": "2026-12-22",
+      "categoria": "industria",
+      "fuente": "Ovejero Noticias",
+      "url": "https://www.ovejeronoticias.cl/2026/12/fach-culmino-campana-antartica-glaciar-union-2026-con-el-100-de-los-objetivos-cientificos-cumplidos/",
+      "alcance": "magallanes",
+      "traducida": false,
+      "seguimiento": "FACh en la Antártica"
+    },
+    {
+      "id": "2026-12-22-inach-primera-mision-glider-autonomo-antartica-236-km",
+      "titulo": "Chile completa su primera misión con un glider submarino autónomo en la Antártica",
+      "resumen": "El INACH operó durante 14 días un glider autónomo que recorrió 236 km y bajó hasta 800 m entre Bahía Fildes y el Estrecho de Bransfield, midiendo temperatura, salinidad, oxígeno y clorofila. Los datos apoyarán la propuesta chileno-argentina de Área Marina Protegida en la Península Antártica.",
+      "fecha": "2026-12-22",
+      "categoria": "innovacion",
+      "fuente": "Ovejero Noticias",
+      "url": "https://www.ovejeronoticias.cl/2026/12/hito-historico-para-la-ciencia-nacional-chile-completa-con-exito-su-primera-mision-de-un-glider-autonomo-en-la-antartica/",
+      "alcance": "magallanes",
+      "traducida": false,
+      "seguimiento": "Antártica"
+    },
+    {
+      "id": "2026-12-22-permian-petroleras-ofrecen-agua-produccion-data-centers-texas",
+      "titulo": "Petroleras del Pérmico ofrecen sus aguas de producción tratadas a los data centers de Texas",
+      "resumen": "Los productores del Pérmico generan hasta 25 millones de barriles diarios de agua de producción y la capacidad de disposición podría saturarse en 2029. Proponen tratarla para enfriar data centers, como el proyecto Kilby de Chevron (2,67 GW) para Microsoft, aunque la ley de Texas aún no tiene una vía clara para ese uso.",
+      "fecha": "2026-12-22",
+      "categoria": "energias",
+      "fuente": "The Texas Tribune",
+      "url": "https://www.texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water/",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-22-piloto-residuos-magallanes-metanol-biogas-hidrogeno-punta-arenas",
+      "titulo": "Proyecto piloto busca convertir residuos orgánicos de Magallanes en metanol con biogás e hidrógeno",
+      "resumen": "Un equipo apoyado por el Gobierno Regional y Corfo prepara un piloto en Punta Arenas que convertiría residuos orgánicos en biogás y, con hidrógeno, en metanol, con CO2 para invernaderos y digestato como abono. Según sus impulsores, a escala completa podría producir 60.000 a 70.000 toneladas al año para la logística antártica y naves regionales.",
+      "fecha": "2026-12-22",
+      "categoria": "energias",
+      "fuente": "Radio Polar",
+      "url": "https://www.radiopolar.com/proyecto-piloto-busca-transformar-residuos-magallanes-metanol-abrir-oportunidades-energeticas",
+      "alcance": "magallanes",
+      "traducida": false
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-11-01-baterias-hierro-aire-ore-energy-100-horas-almacenamiento",
