@@ -11,6 +11,18 @@
         "alcance": "mundo"
     },
     {
+        "id": "2026-12-22-permian-petroleras-ofrecen-agua-produccion-data-centers-texas",
+        "titulo": "Petroleras del Pérmico ofrecen sus aguas de producción tratadas a los data centers de Texas",
+        "resumen": "Los productores del Pérmico generan hasta 25 millones de barriles diarios de agua de producción y la capacidad de disposición podría saturarse en 2029. Proponen tratarla para enfriar data centers, como el proyecto Kilby de Chevron (2,67 GW) para Microsoft, aunque la ley de Texas aún no tiene una vía clara para ese uso.",
+        "fecha": "2026-12-22",
+        "categoria": "energias",
+        "fuente": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water/",
+        "traducida": true,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-22-fach-cierra-campana-glaciar-union-2026-100-objetivos-cientificos",
         "titulo": "FACh cierra la Campaña Antártica Glaciar Unión 2026 con el 100% de los objetivos científicos cumplidos",
         "resumen": "La IV Brigada Aérea cerró en Punta Arenas la XI Campaña Antártica Conjunta en la Estación Glaciar Unión, con 52 personas y todos sus objetivos científicos cumplidos. Los Twin Otter volvieron tras 40 días y cinco vuelos C-130 retiraron 30 toneladas de carga, incluidos residuos. En el Monte Vinson se instalaron tres estaciones meteorológicas.",
