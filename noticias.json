@@ -117,6 +117,18 @@
         "alcance": "chile"
     },
     {
+        "id": "2026-12-21-bnef-auge-ia-data-centers-frena-reduccion-emisiones-eeuu-2035",
+        "titulo": "BNEF: el auge de los data centers de IA frenaría la baja de emisiones de EE.UU. hasta 2035",
+        "resumen": "Según el New Energy Outlook 2026 de BloombergNEF, las emisiones de CO2 de Estados Unidos se mantendrían en su nivel actual hasta 2035 porque las centrales a gas cubrirán la mayor parte de la nueva demanda de los data centers. El gas aparece como la opción más barata para el suministro continuo que necesitan estas instalaciones.",
+        "fecha": "2026-12-21",
+        "categoria": "energias",
+        "fuente": "Bloomberg Law / BloombergNEF",
+        "url": "https://news.bloomberglaw.com/environment-and-energy/ai-boom-threatens-us-cuts-in-greenhouse-gas-emissions-bnef-says",
+        "traducida": true,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-19-eip-130-centrales-gas-centros-datos-eeuu-191-gw",
         "titulo": "EE. UU.: 130 centrales de gas para centros de datos sumarían 191 GW y emisiones como las de Canadá",
         "resumen": "El Environmental Integrity Project identificó 130 proyectos de centrales a gas para alimentar centros de datos en EE. UU., con 191 GW, un 76% más que en abril; cuatro de cada diez están en Texas. A plena capacidad emitirían al año lo mismo que Canadá en 2024, aunque BloombergNEF estima cerca de la mitad.",
