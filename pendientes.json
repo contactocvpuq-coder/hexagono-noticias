@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-18-cable-humboldt-llega-chile-google-desarrollo-pais",
-            "titulo": "Llega a Chile el cable submarino Humboldt, primer enlace directo de fibra entre Sudamérica y Asia-Pacífico",
-            "resumen": "Google y Desarrollo País desembarcaron el cable Humboldt en playa Las Brisas, Santo Domingo (Valparaíso); el tramo submarino hasta Sídney ya está tendido. Según Subtel, las obras en tierra deben partir antes de febrero de 2027 y el servicio comenzar a fines de 2027, con unos 200 empleos.",
-            "fecha": "2026-12-18",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "Subtel",
-            "url": "https://www.subtel.gob.cl/gobierno-anuncia-llegada-del-cable-humboldt-a-chile-de-la-mano-de-google-y-desarrollo-pais/",
             "alcance": "chile",
-            "traducida": false,
-            "sugeridaPor": "Carlos"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-24T13:16:39+00:00"
+        },
         {
             "id": "2026-12-22-chile-segundo-internet-fijo-mas-rapido-mundo-ookla",
             "estado": "publicada",
