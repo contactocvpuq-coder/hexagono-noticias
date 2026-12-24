@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-23-prensa-britanica-temor-argentina-intercepte-danstar-punta-arenas",
-            "titulo": "Prensa británica recoge el temor a que Argentina intercepte al Danstar en su ruta Punta Arenas-Falkland/Malvinas",
-            "resumen": "The Telegraph, The Times, The Independent y Daily Mail cubrieron el viaje del Danstar, que sigue en mantención en Asmar Punta Arenas sin fecha confirmada de zarpe. El alcalde Radonich y el gobernador Flies expresaron temor a una interceptación; Buenos Aires habría negado planes de retener el buque.",
-            "fecha": "2026-12-23",
-            "categoria": "industria",
-            "fuente": "El Mostrador (Aquí Magallanes)",
-            "url": "https://www.elmostrador.cl/aqui-magallanes/2026/12/23/prensa-britanica-recoge-el-temor-a-que-argentina-intercepte-al-danstar",
-            "alcance": "magallanes",
-            "traducida": false,
-            "seguimiento": "Falkland / Malvinas"
-        },
-        {
             "id": "2026-12-21-bnef-auge-ia-data-centers-frena-reduccion-emisiones-eeuu-2035",
             "titulo": "BNEF: el auge de los data centers de IA frenaría la baja de emisiones de EE.UU. hasta 2035",
             "resumen": "Según el New Energy Outlook 2026 de BloombergNEF, las emisiones de CO2 de Estados Unidos se mantendrían en su nivel actual hasta 2035 porque las centrales a gas cubrirán la mayor parte de la nueva demanda de los data centers. El gas aparece como la opción más barata para el suministro continuo que necesitan estas instalaciones.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-23-prensa-britanica-temor-argentina-intercepte-danstar-punta-arenas",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-24T12:34:14+00:00"
+        },
         {
             "id": "2026-12-23-mop-estudia-reposicion-puente-ohiggins-rio-de-las-minas-punta-arenas",
             "estado": "descartada",
