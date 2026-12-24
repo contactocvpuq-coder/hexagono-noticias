@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-21-bnef-auge-ia-data-centers-frena-reduccion-emisiones-eeuu-2035",
-            "titulo": "BNEF: el auge de los data centers de IA frenaría la baja de emisiones de EE.UU. hasta 2035",
-            "resumen": "Según el New Energy Outlook 2026 de BloombergNEF, las emisiones de CO2 de Estados Unidos se mantendrían en su nivel actual hasta 2035 porque las centrales a gas cubrirán la mayor parte de la nueva demanda de los data centers. El gas aparece como la opción más barata para el suministro continuo que necesitan estas instalaciones.",
-            "fecha": "2026-12-21",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "Bloomberg Law / BloombergNEF",
-            "url": "https://news.bloomberglaw.com/environment-and-energy/ai-boom-threatens-us-cuts-in-greenhouse-gas-emissions-bnef-says",
             "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Datacenters y emisiones"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-24T12:34:21+00:00"
+        },
         {
             "id": "2026-12-23-prensa-britanica-temor-argentina-intercepte-danstar-punta-arenas",
             "estado": "publicada",
