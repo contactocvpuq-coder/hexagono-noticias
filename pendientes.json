@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-23-ercot-texas-208-data-centers-70-gw-incertidumbre",
-            "titulo": "Texas: ERCOT evalúa 208 data centers que piden 70 GW, más que la demanda actual de toda su red",
-            "resumen": "El operador de la red de Texas tiene un primer grupo de 208 data centers que suman unos 70 GW, cuando la demanda total en una mañana reciente de diciembre fue de 60 GW. Otros 136 proyectos piden 107 GW más. ERCOT recién sabrá en octubre cuánto consumirá el primer grupo y una auditoría ya descartó 18 de 362 proyectos.",
-            "fecha": "2026-12-23",
-            "categoria": "energias",
-            "fuente": "The Texas Tribune",
-            "url": "https://www.texastribune.org/2026/12/23/how-many-data-centers-are-coming-to-texas/",
-            "alcance": "mundo",
-            "traducida": true,
-            "seguimiento": "Datacenters y emisiones"
-        },
-        {
             "id": "2026-12-23-senado-aprueba-en-general-proyecto-ley-regulacion-ia-chile",
             "titulo": "Senado aprueba en general el proyecto que regula la inteligencia artificial en Chile",
             "resumen": "La Sala del Senado aprobó en general, por 34 votos y 4 abstenciones, el proyecto que regula los sistemas de IA y la robótica. Las indicaciones se reciben hasta el 8 de enero. La indicación sustitutiva del Ejecutivo elimina los niveles de riesgo y las autorizaciones previas, y exige autorización expresa para usar datos de clientes en el entrenamiento de modelos.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-23-ercot-texas-208-data-centers-70-gw-incertidumbre",
+            "estado": "publicada",
+            "categoria": "energias",
+            "alcance": "mundo",
+            "fecha": "2026-12-25T11:41:56+00:00"
+        },
         {
             "id": "2026-12-24-danstar-embargo-judicial-ruta-punta-arenas-stanley",
             "estado": "publicada",
