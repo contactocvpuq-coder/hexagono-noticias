@@ -1,19 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-23-senado-aprueba-en-general-proyecto-ley-regulacion-ia-chile",
-            "titulo": "Senado aprueba en general el proyecto que regula la inteligencia artificial en Chile",
-            "resumen": "La Sala del Senado aprobó en general, por 34 votos y 4 abstenciones, el proyecto que regula los sistemas de IA y la robótica. Las indicaciones se reciben hasta el 8 de enero. La indicación sustitutiva del Ejecutivo elimina los niveles de riesgo y las autorizaciones previas, y exige autorización expresa para usar datos de clientes en el entrenamiento de modelos.",
-            "fecha": "2026-12-23",
+            "estado": "publicada",
             "categoria": "digital",
-            "fuente": "G5 Noticias",
-            "url": "https://g5noticias.cl/2026/12/23/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en-particular/",
             "alcance": "chile",
-            "traducida": false,
-            "seguimiento": "IA"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-25T11:42:05+00:00"
+        },
         {
             "id": "2026-12-23-ercot-texas-208-data-centers-70-gw-incertidumbre",
             "estado": "publicada",
