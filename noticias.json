@@ -24,6 +24,18 @@
         "seguimiento": "Datacenters y emisiones"
     },
     {
+        "id": "2026-12-23-senado-aprueba-en-general-proyecto-ley-regulacion-ia-chile",
+        "titulo": "Senado aprueba en general el proyecto que regula la inteligencia artificial en Chile",
+        "resumen": "La Sala del Senado aprobó en general, por 34 votos y 4 abstenciones, el proyecto que regula los sistemas de IA y la robótica. Las indicaciones se reciben hasta el 8 de enero. La indicación sustitutiva del Ejecutivo elimina los niveles de riesgo y las autorizaciones previas, y exige autorización expresa para usar datos de clientes en el entrenamiento de modelos.",
+        "fecha": "2026-12-23",
+        "categoria": "digital",
+        "fuente": "G5 Noticias",
+        "url": "https://g5noticias.cl/2026/12/23/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en-particular/",
+        "traducida": false,
+        "alcance": "chile",
+        "seguimiento": "IA"
+    },
+    {
         "id": "2026-12-23-prensa-britanica-temor-argentina-intercepte-danstar-punta-arenas",
         "titulo": "Prensa británica recoge el temor a que Argentina intercepte al Danstar en su ruta Punta Arenas-Falkland/Malvinas",
         "resumen": "The Telegraph, The Times, The Independent y Daily Mail cubrieron el viaje del Danstar, que sigue en mantención en Asmar Punta Arenas sin fecha confirmada de zarpe. El alcalde Radonich y el gobernador Flies expresaron temor a una interceptación; Buenos Aires habría negado planes de retener el buque.",
