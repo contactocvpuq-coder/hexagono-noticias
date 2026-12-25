@@ -12,6 +12,18 @@
         "seguimiento": "Falkland / Malvinas"
     },
     {
+        "id": "2026-12-23-ercot-texas-208-data-centers-70-gw-incertidumbre",
+        "titulo": "Texas: ERCOT evalúa 208 data centers que piden 70 GW, más que la demanda actual de toda su red",
+        "resumen": "El operador de la red de Texas tiene un primer grupo de 208 data centers que suman unos 70 GW, cuando la demanda total en una mañana reciente de diciembre fue de 60 GW. Otros 136 proyectos piden 107 GW más. ERCOT recién sabrá en octubre cuánto consumirá el primer grupo y una auditoría ya descartó 18 de 362 proyectos.",
+        "fecha": "2026-12-23",
+        "categoria": "energias",
+        "fuente": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2026/12/23/how-many-data-centers-are-coming-to-texas/",
+        "traducida": true,
+        "alcance": "mundo",
+        "seguimiento": "Datacenters y emisiones"
+    },
+    {
         "id": "2026-12-23-prensa-britanica-temor-argentina-intercepte-danstar-punta-arenas",
         "titulo": "Prensa británica recoge el temor a que Argentina intercepte al Danstar en su ruta Punta Arenas-Falkland/Malvinas",
         "resumen": "The Telegraph, The Times, The Independent y Daily Mail cubrieron el viaje del Danstar, que sigue en mantención en Asmar Punta Arenas sin fecha confirmada de zarpe. El alcalde Radonich y el gobernador Flies expresaron temor a una interceptación; Buenos Aires habría negado planes de retener el buque.",
