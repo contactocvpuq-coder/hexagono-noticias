@@ -1,5 +1,17 @@
 [
     {
+        "id": "2026-12-27-nueva-york-ley-raise-ia-incidentes-72-horas",
+        "titulo": "Nueva York obligará a los grandes desarrolladores de IA a informar incidentes graves en 72 horas",
+        "resumen": "Desde el 1 de enero de 2027 rige en Nueva York la Ley RAISE: los desarrolladores de modelos de IA de frontera (más de 10^26 operaciones de entrenamiento) deberán informar incidentes críticos en 72 horas, o en 24 si hay riesgo inminente para personas. Las multas van de US$1 millón a US$3 millones, y las empresas con ingresos sobre US$500 millones deberán publicar protocolos de seguridad.",
+        "fecha": "2026-12-27",
+        "categoria": "digital",
+        "fuente": "Infobae",
+        "url": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-exigira-a-los-grandes-desarrolladores-de-inteligencia-artificial-que-informen-incidentes-graves-en-72-horas/",
+        "traducida": false,
+        "alcance": "mundo",
+        "seguimiento": "IA"
+    },
+    {
         "id": "2026-12-27-kazajistan-data-center-valley-1-gw-carbon-ekibastuz",
         "titulo": "Kazajistán impulsa un valle de centros de datos de 1 GW alimentado con carbón",
         "resumen": "Kazajistán avanza con Data Center Valley en Ekibastuz, que busca llegar a 1 GW en 2029. La primera fase suma tres centros de datos de 304 MW a fines de 2027, con 500 MW de la central a carbón GRES-1 a 2,5 centavos de dólar el kWh. Usaría unos 839.500 m3 de agua al año, y el Ministerio de Ecología dice que aún no recibe documentos para evaluarlo.",
