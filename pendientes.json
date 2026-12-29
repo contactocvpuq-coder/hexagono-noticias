@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-28-china-primera-lectura-ley-general-inteligencia-artificial",
-            "titulo": "China inicia la revisión de su primera ley general de inteligencia artificial",
-            "resumen": "El Comité Permanente de la Asamblea Popular Nacional de China comenzó el 28 de diciembre una sesión de cuatro días que incluye la primera lectura de una ley general de IA. Según analistas de NPC Observer, necesitará tres lecturas y dos consultas públicas, por lo que se aprobaría probablemente a fines de 2027. También se revisa una reforma a la Ley de Precios contra prácticas abusivas hechas con algoritmos.",
-            "fecha": "2026-12-28",
-            "categoria": "digital",
-            "fuente": "Infobae (EFE)",
-            "url": "https://infobae.com/america/agencias/2026/12/28/el-legislativo-chino-examinara-esta-semana-leyes-sobre-ia-finanzas-y-activos-estatales",
-            "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "IA"
-        },
-        {
             "id": "2026-12-28-fidc-ruta-punta-arenas-falkland-privada-sin-relacion-sea-lion",
             "titulo": "Falkland/Malvinas: la ruta marítima con Punta Arenas es privada y no tiene relación con Sea Lion, dice FIDC",
             "resumen": "La Corporación de Desarrollo de las Falkland/Malvinas (FIDC) aclaró que la ruta de carga Punta Arenas–Stanley, que reabrirá el buque chileno Danstar, es un emprendimiento comercial privado sin vínculo con el proyecto petrolero Sea Lion. Argentina exige autorización previa por el Decreto 256/2010; la Cancillería chilena lo descarta invocando el paso inocente.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-28-china-primera-lectura-ley-general-inteligencia-artificial",
+            "estado": "publicada",
+            "categoria": "digital",
+            "alcance": "mundo",
+            "fecha": "2026-12-29T11:40:59+00:00"
+        },
         {
             "id": "2026-12-28-antartica21-cinco-metas-punta-arenas-ciudad-antartica-2048",
             "estado": "publicada",
