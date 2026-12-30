@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-29-estrecho-magallanes-trafico-sube-40-50-por-ciento-sequia-panama",
-            "titulo": "Tráfico por el Estrecho de Magallanes subió 40% a 50% por la sequía del Canal de Panamá",
-            "resumen": "La Gobernación Marítima de Punta Arenas estima que el paso de naves por el Estrecho creció entre 40% y 50% en agosto y septiembre, menos que el 70% citado por informes internacionales, y proyecta un alza anual de 8% a 10%. Para 2027 se esperan obras por US$100 millones en los muelles Mardones y Prat y US$162 millones en la ampliación del aeropuerto de Punta Arenas.",
-            "fecha": "2026-12-29",
-            "categoria": "industria",
-            "fuente": "ZonaZero",
-            "url": "https://zonazero.cl/2026/12/estrecho-de-magallanes-entre-el-salto-del-trafico-en-el-segundo-semestre-y-los-desafios-que-abre-2027/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-29-irizar-reabastece-orcadas-carlini-petrel-relevo-patrulla-antartica-chile",
             "titulo": "Rompehielos Irízar reabastece tres bases argentinas y comienza el relevo de la Patrulla Antártica Naval con Chile",
             "resumen": "En la primera etapa de su campaña 2026-2027, el rompehielos argentino Almirante Irízar abasteció las bases Orcadas, Carlini y Petrel, donde descargó estructuras para los dos primeros módulos habitacionales. El patrullero ARA Bahía Agradable zarpó de Ushuaia para relevar al remolcador chileno ATF Lientur en la Patrulla Antártica Naval Combinada.",
@@ -24,6 +13,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-29-estrecho-magallanes-trafico-sube-40-50-por-ciento-sequia-panama",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-30T10:55:13+00:00"
+        },
         {
             "id": "2026-12-29-empresas-tecnologicas-magallanes-red-regional-cormag-chiletec",
             "estado": "publicada",
