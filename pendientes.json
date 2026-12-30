@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-29-irizar-reabastece-orcadas-carlini-petrel-relevo-patrulla-antartica-chile",
-            "titulo": "Rompehielos Irízar reabastece tres bases argentinas y comienza el relevo de la Patrulla Antártica Naval con Chile",
-            "resumen": "En la primera etapa de su campaña 2026-2027, el rompehielos argentino Almirante Irízar abasteció las bases Orcadas, Carlini y Petrel, donde descargó estructuras para los dos primeros módulos habitacionales. El patrullero ARA Bahía Agradable zarpó de Ushuaia para relevar al remolcador chileno ATF Lientur en la Patrulla Antártica Naval Combinada.",
-            "fecha": "2026-12-29",
+            "estado": "publicada",
             "categoria": "industria",
-            "fuente": "Infodefensa",
-            "url": "https://www.infodefensa.com/texto-diario/mostrar/6139528/argentina-reabastece-tres-bases-antarticas-prepara-relevo-patrulla-naval-chile",
             "alcance": "mundo",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2026-12-30T10:55:26+00:00"
+        },
         {
             "id": "2026-12-29-estrecho-magallanes-trafico-sube-40-50-por-ciento-sequia-panama",
             "estado": "publicada",
