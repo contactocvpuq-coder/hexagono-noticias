@@ -1,17 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-30-mop-34-mil-millones-obras-portuarias-magallanes-2026",
-            "titulo": "MOP ejecutó $34 mil millones en obras portuarias en Magallanes en 2026; muelle de Bahía Fildes va en 56%",
-            "resumen": "La Dirección de Obras Portuarias invirtió $34 mil millones en Magallanes durante 2026 y generó unos 1.650 empleos. Se inauguró el terminal de pasajeros de Bahía Chilota en Porvenir, el muelle multipropósito de Puerto Williams va en 92% (febrero de 2027) y el muelle antártico de Bahía Fildes en 56%, con término estimado en marzo de 2028.",
-            "fecha": "2026-12-30",
-            "categoria": "industria",
-            "fuente": "ITV Patagonia",
-            "url": "https://www.itvpatagonia.com/noticias/regional/30-12-2026/mop-destaca-inversiones-portuarias-en-magallanes-por-mas-de-34-mil-millones-durante-2026/",
-            "alcance": "magallanes",
-            "traducida": false
-        },
-        {
             "id": "2026-12-30-reino-unido-diseno-falkland-islands-gateway-antartico-stanley",
             "titulo": "Reino Unido encarga el diseño de su puerta antártica en Falkland/Malvinas, en competencia con Punta Arenas",
             "resumen": "UKRI adjudicó el 23 de diciembre el diseño del \"Falkland Islands Gateway\", plataforma logística del British Antarctic Survey en Stanley, a ONE Creative Environments por 47.276 libras. Aparte se planea para 2027 un complejo portuario en Stanley de 100 a 120 millones de libras con Harland & Wolff, lo que suma un tercer actor a la disputa logística entre Punta Arenas y Ushuaia.",
@@ -37,6 +26,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-30-mop-34-mil-millones-obras-portuarias-magallanes-2026",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "magallanes",
+            "fecha": "2026-12-31T11:26:23+00:00"
+        },
         {
             "id": "2026-12-30-eeuu-ordena-seis-centrales-carbon-listas-demanda-data-centers",
             "estado": "publicada",
