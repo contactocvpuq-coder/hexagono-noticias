@@ -1,18 +1,6 @@
 {
     "pendientes": [
         {
-            "id": "2026-12-30-reino-unido-diseno-falkland-islands-gateway-antartico-stanley",
-            "titulo": "Reino Unido encarga el diseño de su puerta antártica en Falkland/Malvinas, en competencia con Punta Arenas",
-            "resumen": "UKRI adjudicó el 23 de diciembre el diseño del \"Falkland Islands Gateway\", plataforma logística del British Antarctic Survey en Stanley, a ONE Creative Environments por 47.276 libras. Aparte se planea para 2027 un complejo portuario en Stanley de 100 a 120 millones de libras con Harland & Wolff, lo que suma un tercer actor a la disputa logística entre Punta Arenas y Ushuaia.",
-            "fecha": "2026-12-30",
-            "categoria": "industria",
-            "fuente": "ZonaZero",
-            "url": "https://zonazero.cl/2026/12/reino-unido-avanza-en-hub-antartico-en-malvinas-en-plena-pugna-entre-punta-arenas-y-ushuaia/",
-            "alcance": "mundo",
-            "traducida": false,
-            "seguimiento": "Falkland / Malvinas"
-        },
-        {
             "id": "2026-12-29-enap-81-anos-descubrimiento-petroleo-magallanes-us174-millones",
             "titulo": "ENAP conmemora 81 años del descubrimiento del petróleo en Magallanes e invierte US$174 millones en 2026",
             "resumen": "ENAP recordó el primer chorro de crudo del 29 de diciembre de 1945 en Tierra del Fuego y distinguió a 77 trabajadores con entre 10 y 45 años de servicio. Su gerente en Magallanes, Rodrigo Bustamante, informó inversiones por unos US$174 millones este año, una producción de gas de más de 4,5 millones de m³ diarios y nuevos proyectos en evaluación ambiental: Dorado-Riquelme, Coipo y Trébol.",
@@ -26,6 +14,13 @@
         }
     ],
     "decisiones": [
+        {
+            "id": "2026-12-30-reino-unido-diseno-falkland-islands-gateway-antartico-stanley",
+            "estado": "publicada",
+            "categoria": "industria",
+            "alcance": "mundo",
+            "fecha": "2026-12-31T11:26:36+00:00"
+        },
         {
             "id": "2026-12-30-mop-34-mil-millones-obras-portuarias-magallanes-2026",
             "estado": "publicada",
