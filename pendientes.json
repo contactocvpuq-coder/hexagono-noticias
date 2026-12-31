@@ -1,6 +1,52 @@
 {
   "pendientes": [
     {
+      "id": "2026-12-31-dalian-primera-terminal-contenedores-automatizada-china-ia",
+      "titulo": "China pone en marcha en Dalian su primera terminal de contenedores totalmente automatizada con IA",
+      "resumen": "La terminal del Puerto de Dalian opera con grúas de muelle a control remoto, grúas de patio autónomas, camiones sin conductor y equipos eléctricos. Según la terminal, la IA redujo de 4 a 8 horas a unos 5 minutos el tiempo para preparar el plan de estiba de grandes buques.",
+      "fecha": "2026-12-31",
+      "categoria": "digital",
+      "fuente": "PortalPortuario",
+      "url": "https://portalportuario.cl/china-comienza-a-operar-primera-terminal-de-contenedores-automatizada-en-puerto-de-dalian/",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-30-eeuu-ordena-seis-centrales-carbon-listas-demanda-data-centers",
+      "titulo": "EE. UU. ordena mantener listas seis centrales a carbón por la demanda de los data centers",
+      "resumen": "El Departamento de Energía emitió órdenes de emergencia que obligan a seis centrales a carbón en cinco estados a seguir disponibles hasta marzo de 2027. En Minnesota e Indiana se citó el crecimiento de los centros de datos de IA; la planta Schahfer tiene contratos de suministro con data centers por unos 4 GW.",
+      "fecha": "2026-12-30",
+      "categoria": "energias",
+      "fuente": "The Next Web",
+      "url": "https://thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-30-mop-34-mil-millones-obras-portuarias-magallanes-2026",
+      "titulo": "MOP ejecutó $34 mil millones en obras portuarias en Magallanes en 2026; muelle de Bahía Fildes va en 56%",
+      "resumen": "La Dirección de Obras Portuarias invirtió $34 mil millones en Magallanes durante 2026 y generó unos 1.650 empleos. Se inauguró el terminal de pasajeros de Bahía Chilota en Porvenir, el muelle multipropósito de Puerto Williams va en 92% (febrero de 2027) y el muelle antártico de Bahía Fildes en 56%, con término estimado en marzo de 2028.",
+      "fecha": "2026-12-30",
+      "categoria": "industria",
+      "fuente": "ITV Patagonia",
+      "url": "https://www.itvpatagonia.com/noticias/regional/30-12-2026/mop-destaca-inversiones-portuarias-en-magallanes-por-mas-de-34-mil-millones-durante-2026/",
+      "alcance": "magallanes",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-30-reino-unido-diseno-falkland-islands-gateway-antartico-stanley",
+      "titulo": "Reino Unido encarga el diseño de su puerta antártica en Falkland/Malvinas, en competencia con Punta Arenas",
+      "resumen": "UKRI adjudicó el 23 de diciembre el diseño del \"Falkland Islands Gateway\", plataforma logística del British Antarctic Survey en Stanley, a ONE Creative Environments por 47.276 libras. Aparte se planea para 2027 un complejo portuario en Stanley de 100 a 120 millones de libras con Harland & Wolff, lo que suma un tercer actor a la disputa logística entre Punta Arenas y Ushuaia.",
+      "fecha": "2026-12-30",
+      "categoria": "industria",
+      "fuente": "ZonaZero",
+      "url": "https://zonazero.cl/2026/12/reino-unido-avanza-en-hub-antartico-en-malvinas-en-plena-pugna-entre-punta-arenas-y-ushuaia/",
+      "alcance": "mundo",
+      "traducida": false,
+      "seguimiento": "Falkland / Malvinas"
+    },
+    {
       "id": "2026-12-29-enap-81-anos-descubrimiento-petroleo-magallanes-us174-millones",
       "titulo": "ENAP conmemora 81 años del descubrimiento del petróleo en Magallanes e invierte US$174 millones en 2026",
       "resumen": "ENAP recordó el primer chorro de crudo del 29 de diciembre de 1945 en Tierra del Fuego y distinguió a 77 trabajadores con entre 10 y 45 años de servicio. Su gerente en Magallanes, Rodrigo Bustamante, informó inversiones por unos US$174 millones este año, una producción de gas de más de 4,5 millones de m³ diarios y nuevos proyectos en evaluación ambiental: Dorado-Riquelme, Coipo y Trébol.",
