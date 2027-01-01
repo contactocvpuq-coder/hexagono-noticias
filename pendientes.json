@@ -1,5 +1,28 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-31-glaciar-thwaites-se-derrite-mas-rapido-nature-communications",
+      "titulo": "El glaciar Thwaites de la Antártida se derrite más rápido de lo previsto, según estudio de UC Irvine y la NASA",
+      "resumen": "Un estudio publicado en Nature Communications estima que Thwaites, que hoy aporta cerca del 4% del alza del nivel del mar, podría sumar hasta 3 cm al año 2100, el doble de lo calculado antes, con 60% de probabilidad de desprenderse de su barrera submarina antes de esa fecha. Los autores planean una expedición de terreno en 2028.",
+      "fecha": "2026-12-31",
+      "categoria": "medioambiente",
+      "fuente": "ZonaZero",
+      "url": "https://zonazero.cl/2026/12/alerta-desde-la-antartica-glaciar-se-derrite-mas-agresivamente-y-enciende-alarmas-en-chile-y-magallanes/",
+      "alcance": "mundo",
+      "traducida": false
+    },
+    {
+      "id": "2026-12-30-coordinador-limitara-solar-eolica-baterias-norte-vertimiento-20-por-ciento",
+      "titulo": "Chile limitará desde enero la solar, la eólica y las baterías del norte; el vertimiento subiría 20%",
+      "resumen": "El Coordinador Eléctrico Nacional aprobó medidas que desde el 5 de enero de 2027 restringirán la operación de plantas solares, eólicas y de almacenamiento en el norte para cuidar la fortaleza de la red. Según Aurora Energy Research, con estas reglas el vertimiento renovable habría crecido unos 0,4 TWh (20%) en octubre y noviembre; los condensadores síncronos pendientes podrían reducir el efecto a la mitad.",
+      "fecha": "2026-12-30",
+      "categoria": "energias",
+      "fuente": "El Periódico de la Energía",
+      "url": "https://elperiodicodelaenergia.com/chile-limitara-la-solar-la-eolica-y-las-baterias-del-norte-desde-enero-los-vertidos-renovables-subirian-un-20/",
+      "alcance": "chile",
+      "traducida": false
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-29-enap-81-anos-descubrimiento-petroleo-magallanes-us174-millones",
