@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-30-coordinador-limitara-solar-eolica-baterias-norte-vertimiento-20-por-ciento",
-            "titulo": "Chile limitará desde enero la solar, la eólica y las baterías del norte; el vertimiento subiría 20%",
-            "resumen": "El Coordinador Eléctrico Nacional aprobó medidas que desde el 5 de enero de 2027 restringirán la operación de plantas solares, eólicas y de almacenamiento en el norte para cuidar la fortaleza de la red. Según Aurora Energy Research, con estas reglas el vertimiento renovable habría crecido unos 0,4 TWh (20%) en octubre y noviembre; los condensadores síncronos pendientes podrían reducir el efecto a la mitad.",
-            "fecha": "2026-12-30",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "El Periódico de la Energía",
-            "url": "https://elperiodicodelaenergia.com/chile-limitara-la-solar-la-eolica-y-las-baterias-del-norte-desde-enero-los-vertidos-renovables-subirian-un-20/",
             "alcance": "chile",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2027-01-01T14:24:11+00:00"
+        },
         {
             "id": "2026-12-31-glaciar-thwaites-se-derrite-mas-rapido-nature-communications",
             "estado": "publicada",
