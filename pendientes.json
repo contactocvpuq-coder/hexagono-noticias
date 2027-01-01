@@ -1,20 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-30-radonich-rechaza-acusacion-fondos-britanicos-danstar-malvinas",
-            "titulo": "Alcalde de Punta Arenas rechaza que fondos de Falkland/Malvinas hayan financiado gestiones por el Danstar",
-            "resumen": "Claudio Radonich desmintió una publicación argentina que, con fuentes anónimas, afirmó que la Corporación de Desarrollo de las islas (FIDC) pagó cerca de US$1 millón para impulsar la ruta del buque Danstar. Según el alcalde, la cifra corresponde a los costos logísticos por viaje que proyecta la naviera. El legislador isleño Jack Ford reiteró que la ruta es un acuerdo comercial privado sin relación con Sea Lion.",
-            "fecha": "2026-12-30",
+            "estado": "publicada",
             "categoria": "industria",
-            "fuente": "Escenario Mundial",
-            "url": "https://www.escenariomundial.com/2026/12/30/el-alcalde-de-punta-arenas-rechaza-las-acusaciones-de-un-medio-argentino-sobre-fondos-britanicos-para-destrabar-el-viaje-del-buque-chileno-danstar-a-malvinas/",
             "alcance": "magallanes",
-            "traducida": false,
-            "seguimiento": "Falkland / Malvinas",
-            "sugeridaPor": "Carlos"
-        }
-    ],
-    "decisiones": [
+            "fecha": "2027-01-01T17:14:34+00:00"
+        },
         {
             "id": "2026-12-31-contaminacion-luminica-salud-biodiversidad-antartica-dipole",
             "estado": "publicada",
