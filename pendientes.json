@@ -1,5 +1,18 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2026-12-31-sag-no-regulara-trafkintu-intercambio-semillas",
+      "titulo": "Red de Semillas Libres: el SAG no regulará el trafkintu ni el intercambio de semillas, pero pide que quede por escrito",
+      "resumen": "Tras la consulta pública del SAG sobre comercio de semilla corriente (66.450 respuestas), la Red de Semillas Libres de Chile afirma que el servicio aclaró que no regulará el trafkintu ni el intercambio sin fines comerciales. El SAG ya había dicho que la norma solo alcanza la venta. La Red exige que esos compromisos queden en la resolución final y hará encuentros territoriales entre enero y marzo.",
+      "fecha": "2026-12-31",
+      "categoria": "industria",
+      "fuente": "El Ciudadano / SAG",
+      "url": "https://www.elciudadano.com/organizacion-social/sag-aclaro-publicamente-que-no-regulara-el-trafkintu-ni-el-intercambio-red-de-semillas-libres-de-chile/12/31/",
+      "alcance": "chile",
+      "traducida": false,
+      "sugeridaPor": "Carlos"
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-31-enap-magallanes-us960-millones-inversion-cinco-anos",
