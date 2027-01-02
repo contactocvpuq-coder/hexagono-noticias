@@ -1,5 +1,29 @@
 {
-  "pendientes": [],
+  "pendientes": [
+    {
+      "id": "2027-01-01-datacenters-suben-cuentas-luz-virginia-pjm",
+      "titulo": "Los datacenters encarecen la luz en EE.UU.: una familia de Virginia paga US$91 más al mes",
+      "resumen": "Fortune relata que una clienta de Dominion Energy en Loudoun, Virginia, pasó de pagar US$320 a US$411 mensuales (+28%). Según IEEFA, los datacenters explicaron cerca del 63% del alza en la subasta de capacidad 2025-26 de PJM, unos US$9.300 millones, y PJM informó el 22 de diciembre un déficit de 16.313 MW para 2029/2030.",
+      "fecha": "2027-01-01",
+      "categoria": "energias",
+      "fuente": "Fortune",
+      "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays",
+      "alcance": "mundo",
+      "traducida": true,
+      "seguimiento": "Datacenters y emisiones"
+    },
+    {
+      "id": "2026-12-31-enap-magallanes-us960-millones-inversion-cinco-anos",
+      "titulo": "ENAP Magallanes proyecta invertir US$960 millones en cinco años en pozos, ductos y nuevos desarrollos",
+      "resumen": "El gerente de ENAP Magallanes, Rodrigo Bustamante, dijo que la empresa invertirá unos US$960 millones en cinco años en la región: pozos horizontales, el Bloque Bravo Riquelme y un nuevo oleoducto. La planta piloto de hidrógeno verde entraría en servicio en 2027 y se estudia un data center con la española Ignis. La producción de gas supera los 4,5 millones de m³ diarios.",
+      "fecha": "2026-12-31",
+      "categoria": "energias",
+      "fuente": "Radio Polar",
+      "url": "https://radiopolar.com/enap-magallanes-proyecta-inversiones-us-960-millones-anos-apuesta-desarrollos-petroleros",
+      "alcance": "magallanes",
+      "traducida": false
+    }
+  ],
   "decisiones": [
     {
       "id": "2026-12-30-radonich-rechaza-acusacion-fondos-britanicos-danstar-malvinas",
