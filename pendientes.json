@@ -1,18 +1,13 @@
 {
-    "pendientes": [
+    "pendientes": [],
+    "decisiones": [
         {
             "id": "2026-12-31-enap-magallanes-us960-millones-inversion-cinco-anos",
-            "titulo": "ENAP Magallanes proyecta invertir US$960 millones en cinco años en pozos, ductos y nuevos desarrollos",
-            "resumen": "El gerente de ENAP Magallanes, Rodrigo Bustamante, dijo que la empresa invertirá unos US$960 millones en cinco años en la región: pozos horizontales, el Bloque Bravo Riquelme y un nuevo oleoducto. La planta piloto de hidrógeno verde entraría en servicio en 2027 y se estudia un data center con la española Ignis. La producción de gas supera los 4,5 millones de m³ diarios.",
-            "fecha": "2026-12-31",
+            "estado": "publicada",
             "categoria": "energias",
-            "fuente": "Radio Polar",
-            "url": "https://radiopolar.com/enap-magallanes-proyecta-inversiones-us-960-millones-anos-apuesta-desarrollos-petroleros",
             "alcance": "magallanes",
-            "traducida": false
-        }
-    ],
-    "decisiones": [
+            "fecha": "2027-01-02T12:08:54+00:00"
+        },
         {
             "id": "2027-01-01-datacenters-suben-cuentas-luz-virginia-pjm",
             "estado": "publicada",
